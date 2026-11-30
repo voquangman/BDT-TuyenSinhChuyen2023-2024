@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CHỦ ĐỀ BẤT ĐẲNG THỨC" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>CHỦ ĐỀ BẤT ĐẲNG THỨC</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- MATHJAX 3 - KHAI BÁO MACROS WIDEPAREN VÀ OVERSET DỰNG CUNG TRÒN CHUẨN XÁC -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true,
+        macros: {
+          wideparen: ['\\overset{\\frown}{#1}', 1],
+          widearc: ['\\overset{\\frown}{#1}', 1],
+          cung: ['\\overset{\\frown}{#1}', 1]
+        }
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <style>
+    :root, body[data-theme="cyber"] {
+      --bg-main: #020617; --text-main: #f8fafc; --text-muted: #94a3b8;
+      --card-bg: rgba(15, 23, 42, 0.88); --card-border: rgba(255, 255, 255, 0.14);
+      --box-bg: rgba(30, 41, 59, 0.72); --box-border: rgba(255, 255, 255, 0.12);
+      --math-color: #38bdf8;
+      --manim-accent: #facc15;
+      --manim-glow: rgba(250, 204, 21, 0.45);
+      --user-font-scale: 1;
+      --ext-tomtat-hdr-bg: #80cbd4; --ext-tomtat-hdr-txt: #064e3b; --ext-tomtat-body-bg: rgba(178, 223, 219, 0.12); --ext-tomtat-border: #4db6ac;
+      --ext-dn-hdr-bg: #b3d4ff; --ext-dn-hdr-txt: #1e3a8a; --ext-dn-body-bg: rgba(219, 234, 254, 0.12); --ext-dn-border: #93c5fd;
+      --ext-dl-hdr-bg: #d8b4fe; --ext-dl-hdr-txt: #581c87; --ext-dl-body-bg: rgba(243, 232, 255, 0.12); --ext-dl-border: #c084fc;
+      --ext-bd-hdr-bg: #a5b4fc; --ext-bd-hdr-txt: #1e1b4b; --ext-bd-body-bg: rgba(199, 210, 254, 0.12); --ext-bd-border: #818cf8;
+      --ext-tc-hdr-bg: #6ee7b7; --ext-tc-hdr-txt: #064e3b; --ext-tc-body-bg: rgba(167, 243, 208, 0.12); --ext-tc-border: #34d399;
+      --ext-hq-hdr-bg: #fde047; --ext-hq-hdr-txt: #713f12; --ext-hq-body-bg: rgba(254, 240, 138, 0.12); --ext-hq-border: #facc15;
+      --ext-cy-hdr-bg: #fca5a5; --ext-cy-hdr-txt: #7f1d1d; --ext-cy-body-bg: rgba(254, 226, 226, 0.12); --ext-cy-border: #f87171;
+    }
+    body[data-theme="aurora"] {
+      --bg-main: #0d0722; --text-main: #fae8ff; --text-muted: #c084fc;
+      --card-bg: rgba(24, 15, 52, 0.88); --card-border: rgba(217, 70, 239, 0.28);
+      --box-bg: rgba(45, 26, 84, 0.72); --box-border: rgba(217, 70, 239, 0.25);
+      --math-color: #60a5fa;
+      --manim-accent: #e879f9;
+      --manim-glow: rgba(232, 121, 249, 0.48);
+      --ext-tomtat-hdr-bg: #2dd4bf; --ext-tomtat-hdr-txt: #042f2e; --ext-tomtat-body-bg: rgba(45, 212, 191, 0.12); --ext-tomtat-border: #14b8a6;
+      --ext-dn-hdr-bg: #60a5fa; --ext-dn-hdr-txt: #0f172a; --ext-dn-body-bg: rgba(96, 165, 250, 0.12); --ext-dn-border: #3b82f6;
+      --ext-dl-hdr-bg: #c084fc; --ext-dl-hdr-txt: #2e1065; --ext-dl-body-bg: rgba(192, 132, 252, 0.12); --ext-dl-border: #a855f7;
+      --ext-bd-hdr-bg: #818cf8; --ext-bd-hdr-txt: #1e1b4b; --ext-bd-body-bg: rgba(129, 140, 248, 0.12); --ext-bd-border: #6366f1;
+      --ext-tc-hdr-bg: #34d399; --ext-tc-hdr-txt: #022c22; --ext-tc-body-bg: rgba(52, 211, 153, 0.12); --ext-tc-border: #10b981;
+      --ext-hq-hdr-bg: #facc15; --ext-hq-hdr-txt: #422006; --ext-hq-body-bg: rgba(250, 204, 21, 0.12); --ext-hq-border: #eab308;
+      --ext-cy-hdr-bg: #f87171; --ext-cy-hdr-txt: #450a0a; --ext-cy-body-bg: rgba(248, 113, 113, 0.12); --ext-cy-border: #ef4444;
+    }
+    body[data-theme="pearl"] {
+      --bg-main: #f1f5f9; --text-main: #0f172a; --text-muted: #475569;
+      --card-bg: rgba(255, 255, 255, 0.96); --card-border: rgba(203, 213, 225, 0.85);
+      --box-bg: rgba(248, 250, 252, 0.95); --box-border: rgba(203, 213, 225, 0.85);
+      --math-color: #1d4ed8;
+      --manim-accent: #d97706;
+      --manim-glow: rgba(217, 119, 6, 0.35);
+      --ext-tomtat-hdr-bg: #80cbd4; --ext-tomtat-hdr-txt: #043927; --ext-tomtat-body-bg: #e0f2f1; --ext-tomtat-border: #4db6ac;
+      --ext-dn-hdr-bg: #b3d4ff; --ext-dn-hdr-txt: #1e3a8a; --ext-dn-body-bg: #edf5ff; --ext-dn-border: #93c5fd;
+      --ext-dl-hdr-bg: #d8b4fe; --ext-dl-hdr-txt: #4c1d95; --ext-dl-body-bg: #f5edff; --ext-dl-border: #c084fc;
+      --ext-bd-hdr-bg: #c7d2fe; --ext-bd-hdr-txt: #312e81; --ext-bd-body-bg: #eef2ff; --ext-bd-border: #818cf8;
+      --ext-tc-hdr-bg: #a7f3d0; --ext-tc-hdr-txt: #065f46; --ext-tc-body-bg: #ecfdf5; --ext-tc-border: #34d399;
+      --ext-hq-hdr-bg: #fef08a; --ext-hq-hdr-txt: #854d0e; --ext-hq-body-bg: #fefce8; --ext-hq-border: #facc15;
+      --ext-cy-hdr-bg: #ffcbd1; --ext-cy-hdr-txt: #881337; --ext-cy-body-bg: #fff0f3; --ext-cy-border: #fda4af;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* ================= TỈ LỆ CỠ CHỮ ĐỘNG TRÌNH CHIẾU ================= */
+    #slide-question, #slide-solution, #interactive-area {
+      font-size: calc(1rem * var(--user-font-scale));
+    }
+
+    /* ================= HUY HIỆU TRÍCH NGUỒN (SOURCE BADGE) ================= */
+    .extest-question-source-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-start;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.35);
+    }
+    .extest-question-source-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.28rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.82em;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(217, 119, 6, 0.14));
+      color: #fbbf24;
+      border: 1.5px solid rgba(245, 158, 11, 0.52);
+      box-shadow: 0 2px 10px rgba(245, 158, 11, 0.14);
+    }
+    body[data-theme="pearl"] .extest-question-source-badge {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      color: #92400e;
+      border-color: #f59e0b;
+    }
+    .extest-source-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.18rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.78em;
+      font-weight: 800;
+      background: rgba(15, 23, 42, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+    }
+    body[data-theme="pearl"] .extest-source-chip {
+      background: rgba(255, 255, 255, 0.72);
+      border-color: rgba(15, 23, 42, 0.18);
+    }
+
+    /* ================= HỆ THỐNG HIỆU ỨNG NHẤN MẠNH KIỂU MANIM (60FPS) ================= */
+    @keyframes manimIndicateAnim {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 var(--manim-glow); background-color: rgba(250, 204, 21, 0.05); }
+      28% { transform: scale(1.045); box-shadow: 0 0 22px 4px var(--manim-glow); background-color: rgba(250, 204, 21, 0.22); }
+      56% { transform: scale(0.99); box-shadow: 0 0 10px 2px var(--manim-glow); background-color: rgba(250, 204, 21, 0.10); }
+      80% { transform: scale(1.03); box-shadow: 0 0 18px 3px var(--manim-glow); background-color: rgba(250, 204, 21, 0.18); }
+      100% { transform: scale(1); box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.35); background-color: rgba(250, 204, 21, 0.12); }
+    }
+
+    @keyframes manimCircumscribeAnim {
+      0% { outline: 2px dashed transparent; outline-offset: 6px; transform: scale(0.98); }
+      35% { outline: 2.5px solid var(--manim-accent); outline-offset: 2px; transform: scale(1.025); box-shadow: 0 0 24px var(--manim-glow); }
+      70% { outline: 2px solid #34d399; outline-offset: 3px; transform: scale(1.01); }
+      100% { outline: 2px solid var(--manim-accent); outline-offset: 2px; transform: scale(1); box-shadow: 0 0 12px var(--manim-glow); }
+    }
+
+    @keyframes manimFlashAnim {
+      0% { filter: brightness(1); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7); }
+      30% { filter: brightness(1.28); box-shadow: 0 0 28px 8px rgba(56, 189, 248, 0.45); }
+      100% { filter: brightness(1); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+    }
+
+    @keyframes manimWiggleAnim {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      20% { transform: rotate(-2.2deg) scale(1.02); }
+      40% { transform: rotate(2.2deg) scale(1.02); }
+      60% { transform: rotate(-1.4deg) scale(1.01); }
+      80% { transform: rotate(1.4deg) scale(1.01); }
+    }
+
+    @keyframes manimPulseSoftAnim {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.35); }
+      50% { transform: scale(1.015); box-shadow: 0 0 16px 3px rgba(16, 185, 129, 0.25); }
+    }
+
+    .manim-indicate, .manim-active-indicate {
+      display: inline-block;
+      border-radius: 8px;
+      padding: 0 5px;
+      animation: manimIndicateAnim 1.15s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
+      will-change: transform, box-shadow;
+    }
+
+    .manim-circumscribe, .manim-active-circumscribe {
+      border-radius: 14px;
+      animation: manimCircumscribeAnim 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
+      will-change: transform, outline-offset;
+    }
+
+    .manim-flash, .manim-active-flash {
+      animation: manimFlashAnim 0.9s ease-out 1 forwards;
+      will-change: filter, box-shadow;
+    }
+
+    .manim-wiggle, .manim-active-wiggle {
+      display: inline-block;
+      animation: manimWiggleAnim 0.65s ease-in-out 1;
+      will-change: transform;
+    }
+
+    .manim-pulse-soft {
+      animation: manimPulseSoftAnim 2.4s ease-in-out infinite;
+    }
+
+    .safe-header {
+      padding-top: max(0.4rem, env(safe-area-inset-top));
+      padding-left: max(0.5rem, env(safe-area-inset-left));
+      padding-right: max(0.5rem, env(safe-area-inset-right));
+    }
+    .safe-main {
+      padding-left: max(0.35rem, env(safe-area-inset-left));
+      padding-right: max(0.35rem, env(safe-area-inset-right));
+      padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+    }
+    .safe-drawer {
+      padding-top: max(0.75rem, env(safe-area-inset-top));
+      padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+      padding-right: max(0.75rem, env(safe-area-inset-right));
+    }
+
+    body.ios-focus-mode #app-header {
+      display: none !important;
+    }
+    body.ios-focus-mode #ios-exit-focus-btn {
+      display: inline-flex !important;
+    }
+
+    .ios-scroll {
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-y: contain;
+    }
+
+    input.ios-input, textarea.ios-input, select.ios-input {
+      font-size: 16px !important;
+    }
+
+    mjx-container, mjx-container * {
+      color: var(--math-color) !important;
+      font-weight: bold;
+    }
+    mjx-container[display="true"] {
+      display: block !important;
+      max-width: 100% !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 2px;
+      margin: 6px 0 !important;
+    }
+
+    .glass-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+    }
+    .box-bg {
+      background-color: var(--box-bg);
+      border: 1px solid var(--box-border);
+    }
+
+    .btn-touch {
+      min-height: 40px;
+      min-width: 40px;
+      touch-action: manipulation;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    @media (min-width: 640px) {
+      .btn-touch { min-height: 44px; min-width: 44px; }
+    }
+
+    /* DANH SÁCH ITEMIZE TIÊU CHUẨN */
+    #slide-question ul:not(.extest-custom-enum),
+    #slide-solution ul:not(.extest-custom-enum),
+    .extest-box ul:not(.extest-custom-enum),
+    #interactive-area ul:not(.extest-custom-enum) {
+      list-style-type: disc !important;
+      margin-left: 1.5rem !important;
+      margin-top: 0.45rem !important;
+      margin-bottom: 0.45rem !important;
+    }
+    #slide-question ul:not(.extest-custom-enum) ul:not(.extest-custom-enum),
+    #slide-solution ul:not(.extest-custom-enum) ul:not(.extest-custom-enum),
+    .extest-box ul:not(.extest-custom-enum) ul:not(.extest-custom-enum),
+    #interactive-area ul:not(.extest-custom-enum) ul:not(.extest-custom-enum) {
+      list-style-type: circle !important;
+    }
+
+    /* DANH SÁCH NHÃN TÙY CHỈNH ex_test (\item[1.1.], \item[4.2.], \item[a)], ...) */
+    #slide-question ul.extest-custom-enum,
+    #slide-solution ul.extest-custom-enum,
+    .extest-box ul.extest-custom-enum,
+    #interactive-area ul.extest-custom-enum {
+      list-style: none !important;
+      margin-left: 0.15rem !important;
+      padding-left: 0 !important;
+      margin-top: 0.45rem !important;
+      margin-bottom: 0.45rem !important;
+    }
+    ul.extest-custom-enum > li.extest-custom-item {
+      display: flex !important;
+      align-items: baseline !important;
+      gap: 0.55rem !important;
+      margin-top: 0.45rem !important;
+      margin-bottom: 0.45rem !important;
+      line-height: 1.65 !important;
+    }
+    ul.extest-custom-enum > li.extest-custom-item > .enum-custom-lbl {
+      flex-shrink: 0 !important;
+      font-weight: 800 !important;
+      color: var(--math-color) !important;
+      white-space: nowrap;
+    }
+    ul.extest-custom-enum > li.extest-custom-item > .enum-custom-body {
+      flex: 1 1 auto !important;
+      min-width: 0 !important;
+    }
+
+    /* DANH SÁCH ENUMERATE PHÂN CẤP TỰ ĐỘNG (a), b) -> 1., 2.) KHI KHÔNG DÙNG NHÃN TÙY CHỈNH */
+    #slide-question ol, #slide-solution ol, .extest-box ol, #interactive-area ol {
+      list-style: none !important;
+      counter-reset: enum-level1;
+      padding-left: 0 !important;
+      margin-left: 0.25rem !important;
+      margin-top: 0.5rem !important;
+      margin-bottom: 0.5rem !important;
+    }
+    #slide-question ol > li, #slide-solution ol > li, .extest-box ol > li, #interactive-area ol > li {
+      counter-increment: enum-level1;
+      position: relative;
+      padding-left: 2.2rem !important;
+      margin-top: 0.35rem !important;
+      margin-bottom: 0.35rem !important;
+      line-height: 1.6 !important;
+    }
+    #slide-question ol > li::before, #slide-solution ol > li::before, .extest-box ol > li::before, #interactive-area ol > li::before {
+      content: counter(enum-level1, lower-alpha) ")";
+      font-weight: 800;
+      color: var(--math-color);
+      position: absolute;
+      left: 0.25rem;
+      top: 0;
+    }
+
+    #slide-question ol ol, #slide-solution ol ol, .extest-box ol ol, #interactive-area ol ol {
+      list-style: none !important;
+      counter-reset: enum-level2;
+      margin-left: 0.25rem !important;
+      margin-top: 0.4rem !important;
+      margin-bottom: 0.4rem !important;
+    }
+    #slide-question ol ol > li, #slide-solution ol ol > li, .extest-box ol ol > li, #interactive-area ol ol > li {
+      counter-increment: enum-level2;
+      position: relative;
+      padding-left: 2rem !important;
+      margin-top: 0.25rem !important;
+      margin-bottom: 0.25rem !important;
+    }
+    #slide-question ol ol > li::before, #slide-solution ol ol > li::before, .extest-box ol ol > li::before, #interactive-area ol ol > li::before {
+      content: counter(enum-level2, decimal) ".";
+      font-weight: 700;
+      color: var(--text-main);
+      position: absolute;
+      left: 0.25rem;
+      top: 0;
+    }
+
+    @media (max-width: 639px) {
+      #slide-question ul:not(.extest-custom-enum),
+      #slide-solution ul:not(.extest-custom-enum),
+      .extest-box ul:not(.extest-custom-enum),
+      #interactive-area ul:not(.extest-custom-enum) {
+        margin-left: 1.1rem !important;
+      }
+      #slide-question ol > li, #slide-solution ol > li, .extest-box ol > li, #interactive-area ol > li {
+        padding-left: 1.75rem !important;
+      }
+    }
+
+    /* ĐỊNH DẠNG BẢNG THỐNG KÊ (\begin{tabular}) CUỘN MƯỢT TRÊN IPHONE */
+    .table-scroll-wrap {
+      -webkit-overflow-scrolling: touch;
+    }
+    #slide-question table, #slide-solution table, .extest-box table {
+      border-collapse: collapse;
+      margin: 6px auto;
+      width: auto;
+      max-width: 100%;
+      font-size: 0.92em;
+      border: 1.5px solid rgba(148, 163, 184, 0.55);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    #slide-question th, #slide-question td,
+    #slide-solution th, #slide-solution td,
+    .extest-box th, .extest-box td {
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      padding: 7px 12px;
+      text-align: center;
+      white-space: nowrap;
+    }
+    #slide-question tr:first-child th, #slide-question tr:first-child td,
+    #slide-solution tr:first-child th, #slide-solution tr:first-child td {
+      background: rgba(99, 102, 241, 0.16);
+      font-weight: 700;
+    }
+
+    /* STYLES MÔI TRƯỜNG EX_TEST & IMMINI */
+    .immini-box { margin: 8px 0; }
+    .extest-box { width: 100%; box-shadow: 0 4px 12px rgba(0,0,0,0.06); margin: 10px 0; border-radius: 12px; overflow: hidden; }
+    .extest-tomtat { border: 2px solid var(--ext-tomtat-border); background: var(--ext-tomtat-body-bg); }
+    .extest-tomtat-hdr { background: var(--ext-tomtat-hdr-bg); color: var(--ext-tomtat-hdr-txt); font-weight: 800; padding: 10px 16px; }
+
+    .extest-dn { border: 1.5px solid var(--ext-dn-border); background: var(--ext-dn-body-bg); }
+    .extest-dn-hdr { background: var(--ext-dn-hdr-bg); color: var(--ext-dn-hdr-txt); font-weight: 700; padding: 8px 14px; }
+
+    .extest-dl { border: 1.5px solid var(--ext-dl-border); background: var(--ext-dl-body-bg); }
+    .extest-dl-hdr { background: var(--ext-dl-hdr-bg); color: var(--ext-dl-hdr-txt); font-weight: 700; padding: 8px 14px; }
+
+    .extest-bd { border: 1.5px solid var(--ext-bd-border); background: var(--ext-bd-body-bg); }
+    .extest-bd-hdr { background: var(--ext-bd-hdr-bg); color: var(--ext-bd-hdr-txt); font-weight: 700; padding: 8px 14px; }
+
+    .extest-tc { border: 1.5px solid var(--ext-tc-border); background: var(--ext-tc-body-bg); }
+    .extest-tc-hdr { background: var(--ext-tc-hdr-bg); color: var(--ext-tc-hdr-txt); font-weight: 700; padding: 8px 14px; }
+
+    .extest-hq { border: 1.5px solid var(--ext-hq-border); background: var(--ext-hq-body-bg); }
+    .extest-hq-hdr { background: var(--ext-hq-hdr-bg); color: var(--ext-hq-hdr-txt); font-weight: 700; padding: 8px 14px; }
+
+    .extest-cy { border: 1.5px solid var(--ext-cy-border); background: var(--ext-cy-body-bg); }
+    .extest-cy-hdr { background: var(--ext-cy-hdr-bg); color: var(--ext-cy-hdr-txt); font-weight: 700; padding: 8px 14px; }
+
+    .extest-dang { border: 2px solid #2563eb; background: var(--card-bg); }
+    .extest-dang-hdr { background: linear-gradient(90deg, #1d4ed8, #2563eb); color: #fff; padding: 10px 16px; font-weight: 800; }
+    .extest-dang-pill { background: #fff; color: #1d4ed8; font-weight: 900; font-size: 0.8rem; padding: 3px 10px; border-radius: 99px; }
+
+    .extest-vd { border: 2px solid #60a5fa; background: var(--card-bg); padding: 14px; }
+    .extest-vd-pill { background: #2563eb; color: #fff; font-weight: 800; font-size: 0.8rem; padding: 4px 14px; border-radius: 99px; display: inline-flex; align-items: center; gap: 6px; }
+
+    /* HÌNH VẼ TIKZ & BIỂU ĐỒ CHUẨN VECTOR SAFARI IOS/IPADOS */
+    .tikz-container {
+      -webkit-overflow-scrolling: touch;
+    }
+    .tikz-container svg {
+      border-radius: 10px;
+      background: #ffffff;
+      padding: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.16);
+    }
+
+    /* TIA LASER POINTER TRÌNH CHIẾU */
+    #laser-dot {
+      position: fixed;
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: radial-gradient(circle, #ffffff 0%, #ef4444 45%, rgba(239, 68, 68, 0) 75%);
+      box-shadow: 0 0 18px 6px rgba(239, 68, 68, 0.85);
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      display: none;
+    }
+  </style>
+</head>
+<body class="flex flex-col justify-between" data-theme="cyber">
+
+  <!-- LASER POINTER DOT -->
+  <div id="laser-dot"></div>
+
+  <!-- TOPBAR HEADER PROMAX 6 RESPONSIVE -->
+  <header id="app-header" class="glass-card border-b safe-header pb-2 sm:pb-2.5 flex items-center justify-between shrink-0 gap-1.5 sm:gap-2 z-30">
+    <div class="flex items-center gap-2 md:gap-3 min-w-0 flex-1">
+      <div class="hidden sm:flex w-10 h-10 rounded-xl bg-indigo-600 items-center justify-center font-black text-white text-lg shadow-lg shrink-0">⚡</div>
+      <div class="min-w-0">
+        <div class="flex items-center gap-2">
+          <h1 class="hidden sm:block text-sm md:text-base font-black uppercase text-indigo-400 leading-tight truncate" id="hdr-exam-title">ĐỀ ÔN THI HỌC SINH GIỎI</h1>
+          <span id="hdr-mode-badge" class="hidden md:inline-block px-2 py-0.5 rounded-lg text-[10px] font-black uppercase"></span>
+        </div>
+        <p class="text-[11px] sm:text-xs opacity-95 sm:opacity-80 font-extrabold sm:font-bold text-emerald-400 whitespace-nowrap truncate leading-tight" id="hdr-school-name">LỚP TOÁN 27 NGUYỄN ĐỨC CẢNH</p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+      <div class="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-xl box-bg border border-amber-500/40 shadow">
+        <i class="fa-solid fa-clock text-amber-500 animate-pulse text-xs sm:text-sm"></i>
+        <span id="timer-display" class="font-mono text-xs sm:text-sm font-black text-amber-500">90:00</span>
+      </div>
+
+      <!-- CỠ CHỮ A- / A+ -->
+      <div class="hidden md:flex items-center rounded-xl box-bg border border-slate-600/50 overflow-hidden">
+        <button onclick="adjustFontScale(-0.08)" title="Thu nhỏ cỡ chữ" class="btn-touch px-2 py-1 text-xs font-black hover:bg-slate-700/50">A-</button>
+        <button onclick="resetFontScale()" id="font-scale-lbl" title="Cỡ chữ mặc định" class="btn-touch px-1.5 py-1 text-[11px] font-bold text-indigo-300 border-x border-slate-600/40">100%</button>
+        <button onclick="adjustFontScale(0.08)" title="Phóng to cỡ chữ" class="btn-touch px-2 py-1 text-xs font-black hover:bg-slate-700/50">A+</button>
+      </div>
+
+      <!-- BẢNG VIẾT NHÁP & LASER -->
+      <button onclick="toggleWhiteboard()" id="btn-whiteboard" title="Bảng viết / Ghi chú trực tiếp (Phím W)" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-500/40 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <i class="fa-solid fa-pen-fancy"></i><span class="hidden xl:inline">Bảng viết</span>
+      </button>
+      <button onclick="toggleLaserPointer()" id="btn-laser" title="Tia Laser chỉ điểm (Phím P)" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <i class="fa-solid fa-bullseye"></i><span class="hidden xl:inline">Laser</span>
+      </button>
+
+      <button onclick="triggerManimSpotlight()" title="Nhấn mạnh trọng tâm kiểu Manim (Phím M)" aria-label="Nhấn mạnh kiểu Manim" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-extrabold bg-amber-500/20 text-amber-300 border border-amber-400/50 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <span>✨</span><span class="hidden xl:inline">Manim</span>
+      </button>
+      <button onclick="cycleTheme()" title="Đổi giao diện" aria-label="Đổi giao diện" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <span id="theme-btn-icon">🌙</span><span id="theme-btn-label" class="hidden 2xl:inline">Cyber</span>
+      </button>
+      <button onclick="toggleTocDrawer()" title="Mục lục câu hỏi" aria-label="Mục lục câu hỏi" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <i class="fa-solid fa-list-check"></i> <span class="hidden sm:inline">Mục Lục</span>
+      </button>
+      <button onclick="toggleFullScreen()" id="btn-fullscreen" title="Phóng to / Thu nhỏ toàn màn hình" aria-label="Toàn màn hình" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-bold glass-card text-indigo-300 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <i id="icon-fullscreen" class="fa-solid fa-expand text-xs sm:text-sm"></i> <span id="label-fullscreen" class="hidden 2xl:inline">Toàn màn hình</span>
+      </button>
+      <button id="btn-header-score" onclick="showScoreModal()" title="Xem điểm" aria-label="Xem điểm" class="btn-touch px-2.5 py-1 rounded-xl text-xs font-bold bg-amber-500/20 text-amber-500 border border-amber-500/40 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+        <i class="fa-solid fa-trophy"></i> <span class="hidden sm:inline">Điểm</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MÀN HÌNH CHÍNH TRÌNH CHIẾU -->
+  <main class="flex-1 safe-main pt-1.5 sm:pt-3 md:pt-4 flex flex-col relative overflow-hidden min-h-0">
+    <div id="slide-card-container" class="glass-card rounded-2xl p-2.5 sm:p-4 md:p-5 flex-1 flex flex-col min-h-0 relative shadow-xl">
+
+      <!-- LỚP CANVAS BẢNG VIẾT NHÁP TRỰC TIẾP (WHITEBOARD OVERLAY) -->
+      <div id="whiteboard-layer" class="hidden absolute inset-0 z-20 rounded-2xl overflow-hidden flex flex-col">
+        <div class="flex items-center justify-between gap-2 px-3 py-2 bg-slate-900/90 border-b border-sky-500/40 backdrop-blur-md">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-xs font-black text-sky-400 mr-1"><i class="fa-solid fa-pen-nib"></i> Bảng viết:</span>
+            <button onclick="setBoardColor('#facc15', false)" class="w-6 h-6 rounded-full bg-yellow-400 border-2 border-white shadow" title="Bút Vàng"></button>
+            <button onclick="setBoardColor('#38bdf8', false)" class="w-6 h-6 rounded-full bg-sky-400 border-2 border-white shadow" title="Bút Xanh dương"></button>
+            <button onclick="setBoardColor('#f43f5e', false)" class="w-6 h-6 rounded-full bg-rose-500 border-2 border-white shadow" title="Bút Đỏ"></button>
+            <button onclick="setBoardColor('#34d399', false)" class="w-6 h-6 rounded-full bg-emerald-400 border-2 border-white shadow" title="Bút Xanh lá"></button>
+            <button onclick="setBoardColor('#ffffff', true)" class="px-2 py-0.5 rounded-lg bg-slate-700 text-white text-xs font-bold border border-slate-500" title="Tẩy"><i class="fa-solid fa-eraser"></i> Tẩy</button>
+            <button onclick="clearWhiteboard()" class="px-2 py-0.5 rounded-lg bg-rose-600/80 text-white text-xs font-bold" title="Xóa toàn bộ bảng"><i class="fa-solid fa-trash"></i> Xóa bảng</button>
+          </div>
+          <button onclick="toggleWhiteboard()" class="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 text-xs font-extrabold border border-slate-600">Đóng bảng</button>
+        </div>
+        <canvas id="whiteboard-canvas" class="flex-1 w-full h-full touch-none cursor-crosshair bg-slate-950/25"></canvas>
+      </div>
+      
+      <div class="flex items-center justify-between pb-2 sm:pb-3 border-b border-slate-700/50 mb-2 sm:mb-3 shrink-0 gap-1.5">
+        <div class="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1">
+          <button onclick="toggleTocDrawer()" title="Mở nhanh Mục lục" class="px-2.5 sm:px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-black bg-indigo-600 text-white shadow-md whitespace-nowrap active:scale-95 transition-transform flex items-center gap-1.5 shrink-0">
+            <span id="slide-num-badge">CÂU 1</span>
+            <i class="fa-solid fa-caret-down text-[10px] opacity-80"></i>
+          </button>
+          <span id="slide-type-badge" class="px-2 sm:px-2.5 py-1 rounded-xl text-[11px] sm:text-xs font-bold box-bg border whitespace-nowrap shrink-0">Trắc nghiệm</span>
+          <!-- HUY HIỆU TRÍCH NGUỒN TRÊN THANH TIÊU ĐỀ SLIDE -->
+          <span id="slide-source-badge" class="hidden px-2.5 py-1 rounded-xl text-[11px] sm:text-xs font-extrabold bg-amber-500/20 text-amber-300 border border-amber-500/45 truncate min-w-0"></span>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button id="ios-exit-focus-btn" onclick="toggleFullScreen()" class="hidden btn-touch px-2.5 py-1 rounded-xl text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40 items-center gap-1 active:scale-95">
+            <i class="fa-solid fa-compress"></i> <span>Thu nhỏ</span>
+          </button>
+          <button onclick="prevSlide()" aria-label="Câu trước" class="btn-touch px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold box-bg flex items-center justify-center gap-1.5 hover:bg-slate-700/50 active:scale-95 transition-transform">
+            <i class="fa-solid fa-chevron-left"></i> <span class="hidden sm:inline">Trước</span>
+          </button>
+          <button onclick="nextSlide()" aria-label="Câu tiếp theo" class="btn-touch px-3 sm:px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 hover:bg-indigo-500 text-white flex items-center justify-center gap-1.5 shadow-md active:scale-95 transition-transform">
+            <span class="hidden sm:inline">Sau</span> <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="main-content-scroll" class="ios-scroll flex-1 space-y-2.5 sm:space-y-4 pr-0.5 sm:pr-1 min-h-0">
+        <div id="slide-question" class="leading-relaxed box-bg p-3 sm:p-5 rounded-xl sm:rounded-2xl border shadow-inner min-w-0 break-words"></div>
+
+        <div id="col-interactive" class="box-bg p-3 sm:p-5 rounded-xl sm:rounded-2xl border flex flex-col space-y-2.5 sm:space-y-3 shadow-inner min-w-0">
+          <h3 class="text-xs sm:text-sm font-extrabold uppercase opacity-80 pb-1.5 sm:pb-2 border-b border-slate-700/50 flex items-center gap-2 text-indigo-400">
+            <i class="fa-solid fa-pen-to-square text-sm sm:text-base"></i> Phần trả lời của học sinh
+          </h3>
+          <div id="interactive-area" class="space-y-2.5 sm:space-y-3"></div>
+        </div>
+
+        <div id="solution-box" class="hidden p-3 sm:p-5 rounded-xl sm:rounded-2xl bg-amber-500/10 border-2 border-amber-500/40 shadow-xl space-y-2.5 sm:space-y-3 min-w-0 break-words">
+          <h4 class="font-extrabold text-amber-400 flex items-center gap-2 text-base md:text-lg"><i class="fa-solid fa-lightbulb text-amber-400"></i> <span id="solution-box-heading">Lời giải chi tiết:</span></h4>
+          <div id="slide-solution" class="leading-relaxed"></div>
+        </div>
+      </div>
+
+      <div id="footer-sol-bar" class="pt-2 sm:pt-3 border-t border-slate-700/50 flex justify-between items-center shrink-0 mt-2 sm:mt-2.5 gap-2">
+        <button onclick="toggleSolution()" id="btn-sol-toggle" class="btn-touch px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-amber-500/20 text-amber-400 border-2 border-amber-500/50 hover:bg-amber-500/30 shadow-md active:scale-95 transition-transform">
+          <i class="fa-solid fa-lock mr-1.5"></i> Xem Lời giải
+        </button>
+        <div class="flex items-center gap-2">
+          <span class="hidden md:inline text-xs opacity-60">Phím tắt: ← → chuyển câu • Space lời giải • W bảng viết • P laser</span>
+          <span class="text-xs sm:text-sm opacity-85 font-extrabold px-2.5 py-1 rounded-lg box-bg" id="progress-indicator">1 / 1</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- OVERLAY & DRAWER BẢNG MỤC LỤC THÔNG MINH -->
+  <div id="toc-overlay" onclick="toggleTocDrawer()" class="fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-xs hidden transition-opacity"></div>
+  <aside id="toc-drawer" class="fixed top-0 right-0 bottom-0 w-[88vw] max-w-md glass-card safe-drawer pl-4 flex flex-col z-50 transition-transform duration-300 ease-out transform translate-x-full border-l-2 border-indigo-500/40 shadow-2xl">
+    <div class="flex justify-between items-center pb-2.5 border-b border-slate-700/50">
+      <h3 class="font-black text-sm sm:text-base text-emerald-400 flex items-center gap-2"><i class="fa-solid fa-list-check"></i> Mục Lục & Trích Nguồn</h3>
+      <button onclick="toggleTocDrawer()" aria-label="Đóng mục lục" class="btn-touch flex items-center justify-center rounded-xl box-bg opacity-85 hover:opacity-100 text-lg"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- THANH TÌM KIẾM & LỌC NHANH THEO NGUỒN / LOẠI -->
+    <div class="mt-2.5 space-y-2 pr-1">
+      <div class="relative">
+        <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-xs text-slate-400"></i>
+        <input type="text" id="toc-search-input" oninput="updateTocGrid()" placeholder="Tìm câu hỏi hoặc nguồn (VD: Hà Nội, Ví dụ...)"
+          class="ios-input w-full pl-8 pr-3 py-2 rounded-xl box-bg border border-indigo-500/30 text-xs font-semibold focus:outline-none focus:border-indigo-400" />
+      </div>
+      <div class="flex gap-1.5 flex-wrap" id="toc-filter-bar">
+        <button onclick="setTocFilter('all')" data-filter="all" class="toc-flt-btn px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-indigo-600 text-white">Tất cả</button>
+        <button onclick="setTocFilter('unanswered')" data-filter="unanswered" class="toc-flt-btn px-2.5 py-1 rounded-lg text-[11px] font-bold box-bg">Chưa làm</button>
+        <button onclick="setTocFilter('theory')" data-filter="theory" class="toc-flt-btn px-2.5 py-1 rounded-lg text-[11px] font-bold box-bg">Lý thuyết / VD</button>
+        <button onclick="setTocFilter('question')" data-filter="question" class="toc-flt-btn px-2.5 py-1 rounded-lg text-[11px] font-bold box-bg">Câu hỏi / BT</button>
+      </div>
+    </div>
+
+    <div id="toc-grid" class="ios-scroll grid grid-cols-2 sm:grid-cols-3 gap-2 flex-1 my-3 pr-1 content-start"></div>
+
+    <div class="pt-2.5 border-t border-slate-700/50 flex items-center justify-between gap-2">
+      <button onclick="resetExamProgress()" class="btn-touch px-3 py-2 rounded-xl text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40 hover:bg-rose-500/30 flex items-center gap-1.5">
+        <i class="fa-solid fa-rotate-left"></i> Làm lại từ đầu
+      </button>
+      <button id="btn-drawer-score" onclick="toggleTocDrawer(); showScoreModal();" class="btn-touch px-3.5 py-2 rounded-xl text-xs font-extrabold bg-amber-500 text-slate-950 shadow flex items-center gap-1.5">
+        <i class="fa-solid fa-trophy"></i> Nộp & Xem điểm
+      </button>
+    </div>
+  </aside>
+
+  <!-- MODAL PHÓNG TO HÌNH VẼ & BIỂU ĐỒ -->
+  <div id="modal-figure-zoom" class="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md hidden flex flex-col justify-between p-3 sm:p-6">
+    <div class="flex items-center justify-between gap-2 shrink-0" style="padding-top: env(safe-area-inset-top);">
+      <span class="text-xs sm:text-sm font-extrabold text-indigo-300 flex items-center gap-2">
+        <i class="fa-solid fa-magnifying-glass-plus"></i> Chế độ Xem chi tiết Hình vẽ / Biểu đồ
+      </span>
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button onclick="adjustFigureZoom(-0.25)" class="btn-touch px-3 py-1.5 rounded-xl bg-slate-800 text-white font-black text-sm border border-slate-600">−</button>
+        <button onclick="resetFigureZoom()" id="zoom-level-label" class="btn-touch px-3 py-1.5 rounded-xl bg-slate-800 text-amber-400 font-bold text-xs border border-slate-600">100%</button>
+        <button onclick="adjustFigureZoom(0.25)" class="btn-touch px-3 py-1.5 rounded-xl bg-slate-800 text-white font-black text-sm border border-slate-600">+</button>
+        <button onclick="closeFigureZoom()" class="btn-touch px-3.5 py-1.5 rounded-xl bg-rose-600 text-white font-extrabold text-xs sm:text-sm ml-1">Đóng</button>
+      </div>
+    </div>
+    <div id="figure-zoom-stage" class="flex-1 overflow-auto flex items-center justify-center my-3 rounded-2xl bg-white p-4 shadow-2xl" style="-webkit-overflow-scrolling: touch;">
+      <div id="figure-zoom-content" class="transition-transform duration-150 origin-center flex items-center justify-center"></div>
+    </div>
+  </div>
+
+  <!-- MODAL BẢNG ĐIỂM -->
+  <div id="modal-score" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md hidden flex items-center justify-center p-4">
+    <div class="glass-card max-w-md w-full rounded-3xl p-6 text-center space-y-5 border-2 border-indigo-500/40 shadow-2xl">
+      <div class="w-16 h-16 rounded-full bg-amber-500/20 text-amber-400 border-2 border-amber-500/40 flex items-center justify-center mx-auto text-2xl shadow-lg"><i class="fa-solid fa-trophy"></i></div>
+      <h3 class="text-xl font-black text-amber-400">KẾT QUẢ BÀI LÀM THI TRỰC TUYẾN</h3>
+      <div id="score-student-info" class="text-xs font-bold text-slate-300 box-bg p-2.5 rounded-xl border"></div>
+      <div id="score-number-wrap" class="text-4xl font-black text-indigo-300"><span id="score-val">0.0</span> <span class="text-sm opacity-60">/ 10.0</span></div>
+      <p id="score-msg" class="text-sm opacity-80 font-medium"></p>
+      <button onclick="document.getElementById('modal-score').classList.add('hidden')" class="btn-touch w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 font-extrabold text-white text-sm shadow-lg">Đóng</button>
+    </div>
+  </div>
+
+  <div id="ios-toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-2xl bg-slate-900/95 text-slate-100 border border-indigo-500/40 text-xs font-bold shadow-2xl pointer-events-none opacity-0 transition-opacity duration-300 text-center max-w-[90vw]"></div>
+
+  <script>
+    let EXAM_INFO = {"department": "27 NGUYỄN ĐỨC CẢNH", "school": "TUYỂN TẬP ĐỀ TUYỂN SINH CHUYÊN", "examName": "CHỦ ĐỀ BẤT ĐẲNG THỨC", "year": "2023 – 2024", "subject": "TOÁN CHUYÊN – LỚP 9", "duration": "90 phút", "examCode": "101", "hasDethiEnv": true};
+    let SLIDES = [{"id": 0, "isCoverSlide": true, "isTheorySlide": false, "title": "Trang Bìa", "source": "", "sourcePlain": "", "type": "Cover", "question": "\n            <div class=\"max-w-4xl mx-auto space-y-4 sm:space-y-6 text-center py-2 sm:py-4\">\n              <div class=\"flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-indigo-500/30 pb-3 sm:pb-4 text-left gap-2\">\n                <div class=\"min-w-0\">\n                  <h3 class=\"text-xs sm:text-sm font-black uppercase text-indigo-400\">27 NGUYỄN ĐỨC CẢNH<\/h3>\n                  <h2 class=\"text-sm sm:text-base font-extrabold text-emerald-400\">TUYỂN TẬP ĐỀ TUYỂN SINH CHUYÊN<\/h2>\n                <\/div>\n                <div class=\"self-start sm:self-auto shrink-0\">\n                  <span class=\"inline-block px-3 py-1 rounded-xl bg-amber-500/20 text-amber-400 border border-amber-500/40 text-xs font-bold\">Mã đề: 101<\/span>\n                <\/div>\n              <\/div>\n\n              <div class=\"py-3 sm:py-6 space-y-2.5 sm:space-y-3\">\n                <h1 class=\"text-xl sm:text-3xl md:text-4xl font-black tracking-tight text-indigo-300 uppercase leading-snug manim-indicate\">CHỦ ĐỀ BẤT ĐẲNG THỨC<\/h1>\n                <p class=\"text-sm sm:text-lg md:text-xl font-bold text-slate-300\">TOÁN CHUYÊN – LỚP 9 - NĂM HỌC 2023 – 2024<\/p>\n                <div class=\"inline-flex items-center gap-2 px-4 py-1.5 rounded-2xl bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 font-bold text-xs sm:text-sm\">\n                  <i class=\"fa-solid fa-clock\"><\/i> Thời gian làm bài: <span>90 phút<\/span>\n                <\/div>\n              <\/div>\n\n              <div class=\"glass-card p-4 sm:p-6 rounded-2xl sm:rounded-3xl max-w-xl mx-auto space-y-3.5 sm:space-y-4 border-2 border-indigo-500/40 text-left shadow-2xl\">\n                <h3 class=\"text-xs sm:text-sm font-black uppercase text-indigo-400 flex items-center gap-2 border-b border-slate-700/50 pb-2\">\n                  <i class=\"fa-solid fa-user-pen\"><\/i> Thông tin Thí sinh dự thi\n                <\/h3>\n                <div class=\"space-y-3\">\n                  <div>\n                    <label for=\"input-student-name\" class=\"block text-xs font-bold text-slate-300 mb-1\">Họ và Tên Học Sinh:<\/label>\n                    <input type=\"text\" id=\"input-student-name\" autocomplete=\"name\" placeholder=\"Nhập đầy đủ Họ và Tên...\" \n                      value=\"\"\n                      class=\"ios-input w-full p-3 rounded-xl box-bg border border-indigo-500/40 font-bold text-amber-400 text-base focus:outline-none focus:border-indigo-400\" />\n                  <\/div>\n                  <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3\">\n                    <div>\n                      <label for=\"input-student-class\" class=\"block text-xs font-bold text-slate-300 mb-1\">Lớp:<\/label>\n                      <input type=\"text\" id=\"input-student-class\" placeholder=\"VD: 8/9\" \n                        value=\"\"\n                        class=\"ios-input w-full p-3 rounded-xl box-bg border border-indigo-500/40 font-bold text-amber-400 text-base focus:outline-none focus:border-indigo-400\" />\n                    <\/div>\n                    <div>\n                      <label for=\"input-student-sbd\" class=\"block text-xs font-bold text-slate-300 mb-1\">Số Báo Danh (SBD):<\/label>\n                      <input type=\"text\" id=\"input-student-sbd\" inputmode=\"numeric\" placeholder=\"VD: 102\" \n                        class=\"ios-input w-full p-3 rounded-xl box-bg border border-indigo-500/40 font-bold text-amber-400 text-base focus:outline-none focus:border-indigo-400\" />\n                    <\/div>\n                  <\/div>\n                <\/div>\n                <button onclick=\"startExamSession()\" class=\"btn-touch w-full py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 active:scale-[0.98] text-white font-black text-base shadow-xl flex items-center justify-center gap-2 transition-all manim-pulse-soft\">\n                  <span>🚀 BẮT ĐẦU LÀM BÀI THI<\/span>\n                <\/button>\n              <\/div>\n            <\/div>\n            ", "options": [], "solution": "", "hasSolutionBar": false}, {"id": 1, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 1", "source": "Trường chuyên Sơn La năm 2023-2024", "sourcePlain": "Trường chuyên Sơn La năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Sơn La năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(x,y, z\\)<\/span> là các số thực dương\nthỏa mãn <span class=\"math inline\">\\(x+ y+ z = xyz\\)<\/span>. Chứng minh\nrằng: <span class=\"math display\">\\[\\dfrac{1+\\sqrt{1+x^2}}{x} +\n\\dfrac{1+\\sqrt{1+y^2}}{y} + \\dfrac{1+\\sqrt{1+z^2}}{z} \\le\nxyz\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 2, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 2", "source": "Trường chuyên Tây Ninh năm 2023-2024", "sourcePlain": "Trường chuyên Tây Ninh năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Tây Ninh năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a,b, c\\)<\/span> là các số thực dương\nthỏa mãn <span class=\"math inline\">\\(a + b + c \\ge 6\\)<\/span>. Tìm giá\ntrị nhỏ nhất của biểu thức: <span class=\"math display\">\\[M =\n\\dfrac{1}{6}(19a+ 22b+ 25c) + 2 \\left( \\dfrac{5}{a} + \\dfrac{6}{b} +\n\\dfrac{7}{c} \\right)\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 3, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 3", "source": "Trường chuyên Thái Bình năm 2023-2024", "sourcePlain": "Trường chuyên Thái Bình năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Thái Bình năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(3\\)<\/span> số thực dương <span\nclass=\"math inline\">\\(x, y, z\\)<\/span> thoả mãn <span\nclass=\"math inline\">\\(xy+ yz+ zx = 1\\)<\/span>. Tìm giá trị lớn nhất của\nbiểu thức: <span class=\"math display\">\\[P = \\dfrac{2x}{\\sqrt{1 + x^2}} +\n\\dfrac{y}{\\sqrt{y^2 + 1}} + \\dfrac{z}{\\sqrt{z^2 + 1}} - x^2 - 28y^2 -\n28z^2\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 4, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 4", "source": "Trường chuyên Quốc Học Huế năm 2023-2024", "sourcePlain": "Trường chuyên Quốc Học Huế năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Quốc Học Huế năm 2023-2024<\/span><\/span><\/div>Cho hai số thực dương <span class=\"math inline\">\\(a,b\\)<\/span> thỏa\nmãn <span class=\"math inline\">\\(4a^2 + b^2 = 2\\)<\/span>. Tìm giá trị nhỏ\nnhất của biểu thức <span class=\"math display\">\\[T = \\dfrac{4a}{2 + b} +\n\\dfrac{b}{1 + a} + \\dfrac{2024}{2a+ b}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 5, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 5", "source": "Trường chuyên Tiền Giang năm 2023-2024", "sourcePlain": "Trường chuyên Tiền Giang năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Tiền Giang năm 2023-2024<\/span><\/span><\/div><p>Cho hai số thực <span class=\"math inline\">\\(x\\)<\/span> và <span\nclass=\"math inline\">\\(y\\)<\/span> thỏa mãn <span class=\"math inline\">\\(x\n&gt; 1, y &gt; 1\\)<\/span>.<\/p>\n<ol>\n<li><p>Chứng minh rằng <span class=\"math inline\">\\(\\dfrac{x}{\\sqrt{x-1}}\n\\ge 2\\)<\/span>.<\/p><\/li>\n<li><p>Tìm giá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(T\n= \\dfrac{x^2}{y-1} + \\dfrac{y^2}{x-1}\\)<\/span>.<\/p><\/li>\n<\/ol>", "options": [], "tfItems": [], "essayItems": [{"label": "Ý 1", "text": "<p>Chứng minh rằng <span class=\"math inline\">\\(\\dfrac{x}{\\sqrt{x-1}}\n\\ge 2\\)<\/span>.<\/p>"}, {"label": "Ý 2", "text": "<p>Tìm giá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(T\n= \\dfrac{x^2}{y-1} + \\dfrac{y^2}{x-1}\\)<\/span>.<\/p>"}], "solution": ""}, {"id": 6, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 6", "source": "Trường chuyên T.P Hồ Chí Minh năm 2022-2023", "sourcePlain": "Trường chuyên T.P Hồ Chí Minh năm 2022-2023", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên T.P Hồ Chí Minh năm 2022-2023<\/span><\/span><\/div><p>Cho các số thực dương <span class=\"math inline\">\\(x,y, z\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(\\sqrt{1 + 4xy} + 2x+ 2y+ 2z =\n5\\)<\/span>.<\/p>\n<ol>\n<li><p>Chứng minh <span\nclass=\"math inline\">\\(\\dfrac{1}{\\sqrt{(2x+1)(2y+1)}} + \\dfrac{1}{2z+1}\n\\ge \\dfrac{2}{3}\\)<\/span>.<\/p><\/li>\n<li><p>Tìm giá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(P\n= \\dfrac{x+1}{2x+1} + \\dfrac{y+1}{2y+1} +\n\\dfrac{2z+3}{4z+2}\\)<\/span>.<\/p><\/li>\n<\/ol>", "options": [], "tfItems": [], "essayItems": [{"label": "Ý 1", "text": "<p>Chứng minh <span\nclass=\"math inline\">\\(\\dfrac{1}{\\sqrt{(2x+1)(2y+1)}} + \\dfrac{1}{2z+1}\n\\ge \\dfrac{2}{3}\\)<\/span>.<\/p>"}, {"label": "Ý 2", "text": "<p>Tìm giá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(P\n= \\dfrac{x+1}{2x+1} + \\dfrac{y+1}{2y+1} +\n\\dfrac{2z+3}{4z+2}\\)<\/span>.<\/p>"}], "solution": ""}, {"id": 7, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 7", "source": "Trường chuyên Vĩnh Long năm 2023-2024", "sourcePlain": "Trường chuyên Vĩnh Long năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Vĩnh Long năm 2023-2024<\/span><\/span><\/div>Tìm giá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(P =\n\\dfrac{x^2+10}{\\sqrt{x^2+9}}\\)<\/span>.", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 8, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 8", "source": "Trường chuyên Vĩnh Phúc năm 2022-2023", "sourcePlain": "Trường chuyên Vĩnh Phúc năm 2022-2023", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Vĩnh Phúc năm 2022-2023<\/span><\/span><\/div><ol>\n<li><p>Cho ba số thực dương <span class=\"math inline\">\\(a,b, c\\)<\/span>\nthoả mãn <span class=\"math inline\">\\(ab + bc + ca = 1\\)<\/span>. Tìm giá\ntrị lớn nhất của biểu thức: <span class=\"math inline\">\\(P =\n\\dfrac{2a}{\\sqrt{1+a^2}} + \\dfrac{b}{\\sqrt{1+b^2}} +\n\\dfrac{c}{\\sqrt{1+c^2}}\\)<\/span>.<\/p><\/li>\n<li><p>Cho ba số thực không âm <span class=\"math inline\">\\(a,b,\nc\\)<\/span> thoả mãn <span class=\"math inline\">\\(ab + bc + ca + abc \\le\n4\\)<\/span>. Chứng minh rằng <span class=\"math inline\">\\(a+ b+ c \\ge ab+\nbc+ ca\\)<\/span>.<\/p><\/li>\n<\/ol>", "options": [], "tfItems": [], "essayItems": [{"label": "Ý 1", "text": "<p>Cho ba số thực dương <span class=\"math inline\">\\(a,b, c\\)<\/span>\nthoả mãn <span class=\"math inline\">\\(ab + bc + ca = 1\\)<\/span>. Tìm giá\ntrị lớn nhất của biểu thức: <span class=\"math inline\">\\(P =\n\\dfrac{2a}{\\sqrt{1+a^2}} + \\dfrac{b}{\\sqrt{1+b^2}} +\n\\dfrac{c}{\\sqrt{1+c^2}}\\)<\/span>.<\/p>"}, {"label": "Ý 2", "text": "<p>Cho ba số thực không âm <span class=\"math inline\">\\(a,b,\nc\\)<\/span> thoả mãn <span class=\"math inline\">\\(ab + bc + ca + abc \\le\n4\\)<\/span>. Chứng minh rằng <span class=\"math inline\">\\(a+ b+ c \\ge ab+\nbc+ ca\\)<\/span>.<\/p>"}], "solution": ""}, {"id": 9, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 9", "source": "Trường chuyên KHTN năm 2023-2024", "sourcePlain": "Trường chuyên KHTN năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên KHTN năm 2023-2024<\/span><\/span><\/div>Với <span class=\"math inline\">\\(x, y, z\\)<\/span> là những số thực\ndương, tìm giá trị nhỏ nhất của biểu thức: <span\nclass=\"math display\">\\[M = \\dfrac{x^{14} - x^6 + 3}{x^2y^2 + zx + zy} +\n\\dfrac{y^{14} - y^6 + 3}{y^2z^2 + xy + xz} + \\dfrac{z^{14} - z^6 +\n3}{z^2x^2 + yz + yx}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 10, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 10", "source": "Trường chuyên tỉnh Hà Nam năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Hà Nam năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Hà Nam năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a,b, c\\)<\/span> là ba số thực dương\nthỏa mãn điều kiện <span class=\"math inline\">\\(\\dfrac{1}{a^2} +\n\\dfrac{1}{b^2} + \\dfrac{1}{c^2} = 1\\)<\/span>. Tìm giá trị lớn nhất của\nbiểu thức: <span class=\"math inline\">\\(P = \\dfrac{1}{\\sqrt{5a^2 + 2ab +\n2b^2}} + \\dfrac{1}{\\sqrt{5b^2 + 2bc + 2c^2}} + \\dfrac{1}{\\sqrt{5c^2 +\n2ca + 2a^2}}.\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 11, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 11", "source": "Trường chuyên Tin T.P Hà Nội năm 2023-2024", "sourcePlain": "Trường chuyên Tin T.P Hà Nội năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Tin T.P Hà Nội năm 2023-2024<\/span><\/span><\/div>Với các số thực <span class=\"math inline\">\\(a,b\\)<\/span> và <span\nclass=\"math inline\">\\(c\\)<\/span> thoả mãn <span\nclass=\"math inline\">\\((a+ 1)(b+ 1)(c+ 1) = (a- 1)(b- 1)(c- 1)\\)<\/span>.\nTìm giá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(A = |a|+\n|b|+ |c|\\)<\/span>.", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 12, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 12", "source": "Trường chuyên toán T.P Hà Nội năm 2023-2024", "sourcePlain": "Trường chuyên toán T.P Hà Nội năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên toán T.P Hà Nội năm 2023-2024<\/span><\/span><\/div>Với các số thực không âm <span class=\"math inline\">\\(a,b\\)<\/span> và\n<span class=\"math inline\">\\(c\\)<\/span> thỏa mãn <span\nclass=\"math inline\">\\(a + 2b + 3c = 1\\)<\/span>, tìm giá trị lớn nhất và\ngiá trị nhỏ nhất của biểu thức <span class=\"math inline\">\\(P = (a+ 6b+\n6c)(a+ b+ c)\\)<\/span>.", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 13, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 13", "source": "Trường chuyên Hà Tĩnh năm 2023-2024", "sourcePlain": "Trường chuyên Hà Tĩnh năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Hà Tĩnh năm 2023-2024<\/span><\/span><\/div>Cho các số thực <span class=\"math inline\">\\(a,b, c\\)<\/span> thỏa mãn\n<span class=\"math inline\">\\(a &gt; b &gt; c\\)<\/span>; <span\nclass=\"math inline\">\\(ab+ bc+ ca &gt; 0\\)<\/span> và <span\nclass=\"math inline\">\\(a+ b+ c = 1\\)<\/span>. Tìm giá trị nhỏ nhất của\nbiểu thức <span class=\"math inline\">\\(P = \\dfrac{1}{a-b} +\n\\dfrac{1}{b-c} + \\dfrac{1}{a-c} +\n\\dfrac{5}{2\\sqrt{ab+bc+ca}}\\)<\/span>.", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 14, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 14", "source": "Trường chuyên Hải Dương năm 2023-2024", "sourcePlain": "Trường chuyên Hải Dương năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Hải Dương năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a,b, c\\)<\/span> là các số không âm và\nkhông có hai số nào đồng thời bằng <span\nclass=\"math inline\">\\(0\\)<\/span>. Chứng minh rằng: <span\nclass=\"math display\">\\[\\dfrac{1}{a^2 + b^2} + \\dfrac{1}{b^2 + c^2} +\n\\dfrac{1}{c^2 + a^2} \\ge \\dfrac{10}{(a+ b+ c)^2}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 15, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 15", "source": "Trường chuyên Hải Phòng năm 2023-2024", "sourcePlain": "Trường chuyên Hải Phòng năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Hải Phòng năm 2023-2024<\/span><\/span><\/div>Cho các số thực <span class=\"math inline\">\\(a,b, c\\)<\/span> thoả mãn\n<span class=\"math inline\">\\(a+ b+ c = 0\\)<\/span>. Tìm giá trị nhỏ nhất\ncủa biểu thức: <span class=\"math display\">\\[P = \\dfrac{2a- 1}{a^2 + 2} +\n\\dfrac{2b- 1}{b^2 + 2} + \\dfrac{2c- 1}{c^2 + 2}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 16, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 16", "source": "Trường chuyên Hòa Bình năm 2023-2024", "sourcePlain": "Trường chuyên Hòa Bình năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Hòa Bình năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a,b &gt; 0\\)<\/span> thỏa mãn <span\nclass=\"math inline\">\\(a(a- 1) + b(b- 1) = ab\\)<\/span>. Tìm giá trị nhỏ\nnhất của biểu thức: <span class=\"math display\">\\[F = \\dfrac{a^2}{b} +\n\\dfrac{b^2}{a} + 2023 \\left( \\dfrac{1}{a} + \\dfrac{1}{b} \\right) +\n\\dfrac{4}{ab}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 17, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 17", "source": "Trường chuyên Hưng Yên năm 2023-2024", "sourcePlain": "Trường chuyên Hưng Yên năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Hưng Yên năm 2023-2024<\/span><\/span><\/div>Cho ba số thực dương <span class=\"math inline\">\\(a, b, c\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(ab + bc + ca = 3abc\\)<\/span>. Tìm\ngiá trị lớn nhất của biểu thức: <span class=\"math inline\">\\(T =\n\\sqrt{\\dfrac{a}{3b^2c^2+abc}} + \\sqrt{\\dfrac{b}{3a^2c^2+abc}} +\n\\sqrt{\\dfrac{c}{3a^2b^2+abc}}.\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 18, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 18", "source": "Trường chuyên Khánh Hòa năm 2023-2024", "sourcePlain": "Trường chuyên Khánh Hòa năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Khánh Hòa năm 2023-2024<\/span><\/span><\/div><ol>\n<li><p>Chứng minh <span class=\"math inline\">\\((x- 1)^2 + (y- 1)^2 + (z-\n1)^2 \\ge \\sqrt{2}(x+ y- 2)(z- 1)\\)<\/span>, với mọi <span\nclass=\"math inline\">\\(x,y, z \\in \\mathbb{R}\\)<\/span>.<\/p><\/li>\n<li><p>Tìm số thực <span class=\"math inline\">\\(k\\)<\/span> nhỏ nhất sao\ncho: <span class=\"math inline\">\\(k[(x- 1)^2 + (y- 1)^2 + (z- 1)^2] \\ge\n|(x+ y- 2)(z- 1)|\\)<\/span>.<\/p><\/li>\n<\/ol>", "options": [], "tfItems": [], "essayItems": [{"label": "Ý 1", "text": "<p>Chứng minh <span class=\"math inline\">\\((x- 1)^2 + (y- 1)^2 + (z-\n1)^2 \\ge \\sqrt{2}(x+ y- 2)(z- 1)\\)<\/span>, với mọi <span\nclass=\"math inline\">\\(x,y, z \\in \\mathbb{R}\\)<\/span>.<\/p>"}, {"label": "Ý 2", "text": "<p>Tìm số thực <span class=\"math inline\">\\(k\\)<\/span> nhỏ nhất sao\ncho: <span class=\"math inline\">\\(k[(x- 1)^2 + (y- 1)^2 + (z- 1)^2] \\ge\n|(x+ y- 2)(z- 1)|\\)<\/span>.<\/p>"}], "solution": ""}, {"id": 19, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 19", "source": "Trường chuyên Lai Châu năm 2023-2024", "sourcePlain": "Trường chuyên Lai Châu năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Lai Châu năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a, b, c\\)<\/span> là các số thực dương\nthỏa mãn <span class=\"math inline\">\\(a+ b+ c = 3\\)<\/span>. Chứng minh\nrằng: <span class=\"math display\">\\[\\dfrac{ab}{\\sqrt{c^2+3}} +\n\\dfrac{bc}{\\sqrt{a^2+3}} + \\dfrac{ac}{\\sqrt{b^2+3}} \\le\n\\dfrac{3}{2}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 20, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 20", "source": "Trường chuyên tỉnh Bà Rịa - Vũng Tàu năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Bà Rịa - Vũng Tàu năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Bà Rịa - Vũng Tàu năm 2023-2024<\/span><\/span><\/div>Với các số thực dương <span class=\"math inline\">\\(a,b, c\\)<\/span>\nthay đổi thoả mãn <span class=\"math inline\">\\(abc = 1\\)<\/span>. Tìm giá\ntrị nhỏ nhất của biểu thức: <span class=\"math display\">\\[P =\n\\dfrac{a^2}{\\sqrt{(1 + 8a^3)(1 + 8b^3)}} + \\dfrac{b^2}{\\sqrt{(1 +\n8b^3)(1 + 8c^3)}} + \\dfrac{c^2}{\\sqrt{(1 + 8c^3)(1 +\n8a^3)}}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 21, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 21", "source": "Trường chuyên tỉnh Bắc Giang năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Bắc Giang năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Bắc Giang năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(x, y, z\\)<\/span> là các số thực dương\nvà thỏa mãn điều kiện <span class=\"math inline\">\\(x + y + z =\nxyz\\)<\/span>. Tìm giá trị lớn nhất của các biểu thức <span\nclass=\"math inline\">\\(P = \\dfrac{1}{\\sqrt{1+x^2}} +\n\\dfrac{1}{\\sqrt{1+y^2}} + \\dfrac{1}{\\sqrt{1+z^2}}\\)<\/span>. [2, 3]", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 22, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 22", "source": "Trường chuyên tỉnh Bắc Ninh năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Bắc Ninh năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Bắc Ninh năm 2023-2024<\/span><\/span><\/div>Cho các số thực dương <span class=\"math inline\">\\(a,b, c\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(a+ b+ c = 3\\)<\/span>. Chứng minh\nrằng <span class=\"math inline\">\\(\\dfrac{15}{ab+ bc+ ca} \\ge 6 -\nabc\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 23, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 23", "source": "Trường chuyên tỉnh Bến Tre năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Bến Tre năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Bến Tre năm 2023-2024<\/span><\/span><\/div>Cho số thực <span class=\"math inline\">\\(x\\)<\/span> thỏa mãn <span\nclass=\"math inline\">\\(0 &lt; x &lt; \\dfrac{1}{2}\\)<\/span>. Tìm giá trị\nnhỏ nhất của biểu thức <span class=\"math inline\">\\(A = \\dfrac{2-x}{1-2x}\n+ \\dfrac{1+2x}{3x}\\)<\/span>.", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 24, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 24", "source": "Trường chuyên tỉnh Bình Phước năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Bình Phước năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Bình Phước năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a,b, c\\)<\/span> là các số dương.\nChứng minh: <span class=\"math inline\">\\(\\dfrac{bc}{2a+ b+ c} +\n\\dfrac{ca}{2b+ c+ a} + \\dfrac{ab}{2c+ a+ b} \\le \\dfrac{a+ b+\nc}{4}.\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 25, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 25", "source": "Trường chuyên tỉnh Cần Thơ năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Cần Thơ năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Cần Thơ năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a,b, c\\)<\/span> là các số thực không\nnhỏ hơn <span class=\"math inline\">\\(1\\)<\/span>. Chứng minh rằng: <span\nclass=\"math display\">\\[\\dfrac{\\sqrt{ab-1}}{b+c} +\n\\dfrac{\\sqrt{bc-1}}{c+a} + \\dfrac{\\sqrt{ca-1}}{a+b} \\le\n\\dfrac{a+b+c}{4}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 26, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 26", "source": "Trường chuyên tỉnh Cao Bằng năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Cao Bằng năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Cao Bằng năm 2023-2024<\/span><\/span><\/div>Với <span class=\"math inline\">\\(a,b, c\\)<\/span> là ba số thực dương,\nchứng minh rằng: <span class=\"math display\">\\[\\dfrac{a^2}{\\sqrt{3a^2 +\n8b^2 + 14ab}} + \\dfrac{b^2}{\\sqrt{3b^2 + 8c^2 + 14bc}} +\n\\dfrac{c^2}{\\sqrt{3c^2 + 8a^2 + 14ca}} \\ge \\dfrac{a+ b+\nc}{5}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 27, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 27", "source": "Trường chuyên T.P Đà Nẵng năm 2023-2024", "sourcePlain": "Trường chuyên T.P Đà Nẵng năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên T.P Đà Nẵng năm 2023-2024<\/span><\/span><\/div>Cho các số thực dương <span class=\"math inline\">\\(x, y, z\\)<\/span>\nthoả mãn <span class=\"math inline\">\\(xyz = 1\\)<\/span>. Chứng minh rằng:\n<span class=\"math display\">\\[2008(x^2 + y^2 + z^2) +\n15\\left(\\dfrac{1}{x} + \\dfrac{1}{y} + \\dfrac{1}{z}\\right) \\ge 2023(x + y\n+ z).\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 28, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 28", "source": "Trường chuyên tỉnh Đắk Lắk năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Đắk Lắk năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Đắk Lắk năm 2023-2024<\/span><\/span><\/div>Cho các số thực <span class=\"math inline\">\\(x,y, z, t\\)<\/span> thỏa\nmãn <span class=\"math inline\">\\(x^2 + y^2 + z^2 + t^2 = 1\\)<\/span>. Tìm\ngiá trị lớn nhất của biểu thức <span class=\"math inline\">\\(A = xy+ xz+\nxt+ yz+ yt+ 3zt\\)<\/span>.", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 29, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 29", "source": "Trường chuyên tỉnh Đồng Nai năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Đồng Nai năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Đồng Nai năm 2023-2024<\/span><\/span><\/div>Cho hai số dương <span class=\"math inline\">\\(x\\)<\/span> và <span\nclass=\"math inline\">\\(y\\)<\/span> thỏa mãn <span class=\"math inline\">\\(x+\ny = 2\\)<\/span>. Tìm giá trị nhỏ nhất của biểu thức <span\nclass=\"math display\">\\[B = x^2 + y^2 + \\dfrac{1}{x^2 + y^2}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 30, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 30", "source": "Trường chuyên tỉnh Lào Cai năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Lào Cai năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Lào Cai năm 2023-2024<\/span><\/span><\/div><ol>\n<li><p>Cho <span class=\"math inline\">\\(a \\ge 3\\)<\/span>. Tìm giá trị nhỏ\nnhất của biểu thức <span class=\"math inline\">\\(Q = a^2 +\n\\dfrac{2}{3a}\\)<\/span>.<\/p><\/li>\n<li><p>Cho ba số thực dương <span class=\"math inline\">\\(a, b, c\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(a+ b+ c \\le 1\\)<\/span>. Chứng minh\nrằng: <span class=\"math display\">\\[\\dfrac{a(3bc+ 1)^2}{c^2(3ac+ 1)} +\n\\dfrac{b(3ca+ 1)^2}{a^2(3ab+ 1)} + \\dfrac{c(3ab+ 1)^2}{b^2(3bc+ 1)} \\ge\n12\\]<\/span><\/p><\/li>\n<\/ol>", "options": [], "tfItems": [], "essayItems": [{"label": "Ý 1", "text": "<p>Cho <span class=\"math inline\">\\(a \\ge 3\\)<\/span>. Tìm giá trị nhỏ\nnhất của biểu thức <span class=\"math inline\">\\(Q = a^2 +\n\\dfrac{2}{3a}\\)<\/span>.<\/p>"}, {"label": "Ý 2", "text": "<p>Cho ba số thực dương <span class=\"math inline\">\\(a, b, c\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(a+ b+ c \\le 1\\)<\/span>. Chứng minh\nrằng: <span class=\"math display\">\\[\\dfrac{a(3bc+ 1)^2}{c^2(3ac+ 1)} +\n\\dfrac{b(3ca+ 1)^2}{a^2(3ab+ 1)} + \\dfrac{c(3ab+ 1)^2}{b^2(3bc+ 1)} \\ge\n12\\]<\/span><\/p>"}], "solution": ""}, {"id": 31, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 31", "source": "Trường chuyên tỉnh Long An năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Long An năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Long An năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a \\ge 0, b \\ge 0\\)<\/span> thỏa mãn\n<span class=\"math inline\">\\(2a+ 3b \\le 6\\)<\/span> và <span\nclass=\"math inline\">\\(2a+ b \\le 4\\)<\/span>. Chứng minh rằng: <span\nclass=\"math inline\">\\(-\\dfrac{22}{9} \\le a^2 - 2a - b \\le\n0.\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 32, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 32", "source": "Trường chuyên tỉnh Nam Định năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Nam Định năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Nam Định năm 2023-2024<\/span><\/span><\/div>Cho các số thực <span class=\"math inline\">\\(x, y, z\\)<\/span> thỏa mãn\n<span class=\"math inline\">\\(0 \\le x, y, z \\le 4\\)<\/span>. Chứng minh\nrằng: <span class=\"math display\">\\[x^2y + y^2z + z^2x + 16 \\ge xy^2 +\nyz^2 + zx^2\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 33, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 33", "source": "Trường chuyên tỉnh Nghệ An năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Nghệ An năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Nghệ An năm 2023-2024<\/span><\/span><\/div>Cho các số thực <span class=\"math inline\">\\(a, b, c\\)<\/span> thỏa mãn\n<span class=\"math inline\">\\(a, b, c \\ge 1\\)<\/span> và <span\nclass=\"math inline\">\\(a^2 + 4b^2 + c^2 + 2ab + 12 = 3(a + 5b +\nc)\\)<\/span>. Tìm giá trị nhỏ nhất của biểu thức: <span\nclass=\"math inline\">\\(T = \\dfrac{a^3}{a + (a+b)^2} + \\dfrac{a^2}{a +\nc^2}\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 34, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 34", "source": "Trường chuyên Đại Học Vinh năm 2023-2024", "sourcePlain": "Trường chuyên Đại Học Vinh năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Đại Học Vinh năm 2023-2024<\/span><\/span><\/div>Xét các số thực không âm <span class=\"math inline\">\\(a, b, c\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(a^2 + b^2 + c^2 = 1\\)<\/span>. Tìm\ngiá trị lớn nhất của biểu thức: <span class=\"math display\">\\[P =\n\\dfrac{1}{\\sqrt{a+1}} + \\dfrac{1}{\\sqrt{b+1}} +\n\\dfrac{1}{\\sqrt{c+2}}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 35, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 35", "source": "Trường chuyên tỉnh Ninh Bình năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Ninh Bình năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Ninh Bình năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(a, b, c\\)<\/span> là các số thực dương\nthỏa mãn <span class=\"math inline\">\\(a+ b+ c = 6\\)<\/span>. Chứng minh\nrằng: <span class=\"math display\">\\[\\dfrac{a}{\\sqrt{b^3+1}} +\n\\dfrac{b}{\\sqrt{c^3+1}} + \\dfrac{c}{\\sqrt{a^3+1}} \\ge 2\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 36, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 36", "source": "Trường chuyên Tin Phú Thọ năm 2023-2024", "sourcePlain": "Trường chuyên Tin Phú Thọ năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Tin Phú Thọ năm 2023-2024<\/span><\/span><\/div>Xét ba số <span class=\"math inline\">\\(x, y, z \\ge 2\\)<\/span> thỏa mãn\n<span class=\"math inline\">\\(4xyz = 9(x+ y+ z) + 27\\)<\/span>. Tìm giá trị\nlớn nhất của biểu thức: <span class=\"math display\">\\[Q =\n\\dfrac{\\sqrt{x^2-4}}{x} + \\dfrac{\\sqrt{y^2-4}}{y} +\n\\dfrac{\\sqrt{z^2-4}}{z}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 37, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 37", "source": "Trường chuyên Toán Phú Thọ năm 2023-2024", "sourcePlain": "Trường chuyên Toán Phú Thọ năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên Toán Phú Thọ năm 2023-2024<\/span><\/span><\/div>Xét các số thực dương <span class=\"math inline\">\\(a, b, c\\)<\/span>.\nTìm giá trị nhỏ nhất của biểu thức: <span class=\"math display\">\\[F =\n\\dfrac{a}{\\sqrt{a^2+9bc}} + \\dfrac{b}{\\sqrt{b^2+9ac}} +\n\\dfrac{c}{\\sqrt{c^2+9ab}}\\]<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 38, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 38", "source": "Trường chuyên tỉnh Phú Yên năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Phú Yên năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Phú Yên năm 2023-2024<\/span><\/span><\/div>Cho <span class=\"math inline\">\\(x \\ge 1, 0 &lt; y \\le 1\\)<\/span>.\nChứng minh rằng: <span class=\"math inline\">\\(\\dfrac{1}{x+1} +\n\\dfrac{1}{y+1} \\ge \\dfrac{x}{x^2+y} + \\dfrac{y}{y^2+x}.\\)<\/span>", "options": [], "tfItems": [], "essayItems": [{"label": "Đáp số / Kết quả", "text": ""}], "solution": ""}, {"id": 39, "isCoverSlide": false, "isTheorySlide": false, "hasSolutionBar": false, "title": "Câu 39", "source": "Trường chuyên tỉnh Quảng Trị năm 2023-2024", "sourcePlain": "Trường chuyên tỉnh Quảng Trị năm 2023-2024", "type": "Essay", "level": "", "question": "<div class=\"extest-question-source-bar\"><span class=\"extest-question-source-badge\"><i class=\"fa-solid fa-book-open\"><\/i> <span>Trường chuyên tỉnh Quảng Trị năm 2023-2024<\/span><\/span><\/div><p>Cho các số thực dương <span class=\"math inline\">\\(a, b, c\\)<\/span>\nthỏa mãn <span class=\"math inline\">\\(ab+ bc+ ca = abc\\)<\/span>.<\/p>\n<ol>\n<li><p>Chứng minh <span class=\"math inline\">\\(a+ b+ c \\ge\n9\\)<\/span>.<\/p><\/li>\n<li><p>Chứng minh <span class=\"math inline\">\\(a+ b+ c \\ge 4 \\left(\n\\dfrac{a}{bc} + \\dfrac{b}{ca} + \\dfrac{c}{ab} \\right) +\n5\\)<\/span>.<\/p><\/li>\n<\/ol>", "options": [], "tfItems": [], "essayItems": [{"label": "Ý 1", "text": "<p>Chứng minh <span class=\"math inline\">\\(a+ b+ c \\ge\n9\\)<\/span>.<\/p>"}, {"label": "Ý 2", "text": "<p>Chứng minh <span class=\"math inline\">\\(a+ b+ c \\ge 4 \\left(\n\\dfrac{a}{bc} + \\dfrac{b}{ca} + \\dfrac{c}{ab} \\right) +\n5\\)<\/span>.<\/p>"}], "solution": ""}];
+    const PUBLISH_MODE = "student-strip";
+    const INITIAL_TIMER_SECONDS = 5400;
+    let timerSeconds = INITIAL_TIMER_SECONDS;
+    let timerRunning = false;
+
+    const STORAGE_KEY = 'extest_promax6_' + PUBLISH_MODE + '_' + encodeURIComponent((EXAM_INFO.examName || 'exam') + '_' + (EXAM_INFO.examCode || '101'));
+
+    let currentIndex = 0;
+    let userAnswers = {};
+    let unlockedSlides = {};
+    let showSol = false;
+    let studentData = { name: "", studentClass: "", sbd: "" };
+    let currentThemeIndex = 0;
+    let userFontScale = 1.0;
+    let tocFilter = 'all';
+
+    const themes = ["cyber", "aurora", "pearl"];
+    const themeIcons = ["🌙", "🔮", "☀️"];
+    const themeLabels = ["Cyber", "Aurora", "Ngọc Trai"];
+
+    function adjustFontScale(delta) {
+      userFontScale = Math.min(1.45, Math.max(0.84, +(userFontScale + delta).toFixed(2)));
+      applyFontScale();
+      saveStateToStorage();
+    }
+
+    function resetFontScale() {
+      userFontScale = 1.0;
+      applyFontScale();
+      saveStateToStorage();
+    }
+
+    function applyFontScale() {
+      document.documentElement.style.setProperty('--user-font-scale', userFontScale);
+      const lbl = document.getElementById('font-scale-lbl');
+      if (lbl) lbl.innerText = Math.round(userFontScale * 100) + '%';
+    }
+
+    function setTocFilter(flt) {
+      tocFilter = flt;
+      document.querySelectorAll('.toc-flt-btn').forEach(btn => {
+        if (btn.getAttribute('data-filter') === flt) {
+          btn.className = 'toc-flt-btn px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-indigo-600 text-white';
+        } else {
+          btn.className = 'toc-flt-btn px-2.5 py-1 rounded-lg text-[11px] font-bold box-bg';
+        }
+      });
+      updateTocGrid();
+    }
+
+    /* ================= BẢNG VIẾT NHÁP TRỰC TIẾP ================= */
+    let wbActive = false;
+    let wbDrawing = false;
+    let wbColor = '#facc15';
+    let wbEraser = false;
+
+    function toggleWhiteboard() {
+      const layer = document.getElementById('whiteboard-layer');
+      const btn = document.getElementById('btn-whiteboard');
+      if (!layer) return;
+      wbActive = !wbActive;
+      if (wbActive) {
+        layer.classList.remove('hidden');
+        if (btn) btn.classList.add('ring-2', 'ring-sky-400', 'bg-sky-600', 'text-white');
+        resizeWhiteboardCanvas();
+        showToast("✏️ Đã bật Bảng viết trực tiếp trên màn hình!");
+      } else {
+        layer.classList.add('hidden');
+        if (btn) btn.classList.remove('ring-2', 'ring-sky-400', 'bg-sky-600', 'text-white');
+      }
+    }
+
+    function setBoardColor(col, isEraser) {
+      wbColor = col;
+      wbEraser = !!isEraser;
+    }
+
+    function clearWhiteboard() {
+      const canvas = document.getElementById('whiteboard-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+    function resizeWhiteboardCanvas() {
+      const canvas = document.getElementById('whiteboard-canvas');
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0 && (canvas.width !== Math.round(rect.width) || canvas.height !== Math.round(rect.height))) {
+        canvas.width = Math.round(rect.width);
+        canvas.height = Math.round(rect.height);
+      }
+    }
+
+    (function initWhiteboardEvents() {
+      const canvas = document.getElementById('whiteboard-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function getPos(e) {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: clientX - rect.left, y: clientY - rect.top };
+      }
+
+      function startDraw(e) {
+        wbDrawing = true;
+        const p = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+      }
+
+      function moveDraw(e) {
+        if (!wbDrawing) return;
+        e.preventDefault();
+        const p = getPos(e);
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        if (wbEraser) {
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.lineWidth = 24;
+        } else {
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.strokeStyle = wbColor;
+          ctx.lineWidth = 3.2;
+        }
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      }
+
+      function endDraw() {
+        wbDrawing = false;
+        ctx.closePath();
+      }
+
+      canvas.addEventListener('mousedown', startDraw);
+      canvas.addEventListener('mousemove', moveDraw);
+      window.addEventListener('mouseup', endDraw);
+      canvas.addEventListener('touchstart', startDraw, { passive: false });
+      canvas.addEventListener('touchmove', moveDraw, { passive: false });
+      canvas.addEventListener('touchend', endDraw);
+      window.addEventListener('resize', () => { if (wbActive) resizeWhiteboardCanvas(); });
+    })();
+
+    /* ================= LASER POINTER TRÌNH CHIẾU ================= */
+    let laserActive = false;
+
+    function toggleLaserPointer() {
+      laserActive = !laserActive;
+      const dot = document.getElementById('laser-dot');
+      const btn = document.getElementById('btn-laser');
+      if (laserActive) {
+        if (btn) btn.classList.add('ring-2', 'ring-rose-400', 'bg-rose-600', 'text-white');
+        showToast("🔴 Đã bật Tia Laser chỉ điểm (Di chuyển chuột hoặc chạm màn hình)");
+      } else {
+        if (dot) dot.style.display = 'none';
+        if (btn) btn.classList.remove('ring-2', 'ring-rose-400', 'bg-rose-600', 'text-white');
+      }
+    }
+
+    document.addEventListener('mousemove', (e) => {
+      if (!laserActive) return;
+      const dot = document.getElementById('laser-dot');
+      if (dot) {
+        dot.style.display = 'block';
+        dot.style.left = e.clientX + 'px';
+        dot.style.top = e.clientY + 'px';
+      }
+    });
+    document.addEventListener('touchmove', (e) => {
+      if (!laserActive || !e.touches || !e.touches[0]) return;
+      const dot = document.getElementById('laser-dot');
+      if (dot) {
+        dot.style.display = 'block';
+        dot.style.left = e.touches[0].clientX + 'px';
+        dot.style.top = e.touches[0].clientY + 'px';
+      }
+    }, { passive: true });
+
+    function toggleNestedSolution(solDomId, btnDomId, defaultLabel) {
+      const box = document.getElementById(solDomId);
+      const btn = document.getElementById(btnDomId);
+      if (!box || !btn) return;
+      const isHidden = box.classList.contains('hidden');
+      if (isHidden) {
+        box.classList.remove('hidden');
+        replayManimClass(box, 'manim-active-circumscribe');
+        btn.innerHTML = '<i class="fa-solid fa-eye-slash"></i> <span>Ẩn lời giải</span>';
+        renderMath();
+        setTimeout(() => box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 120);
+      } else {
+        box.classList.add('hidden');
+        btn.innerHTML = `<i class="fa-solid fa-lightbulb"></i> <span>${defaultLabel || 'Xem lời giải'}</span>`;
+      }
+    }
+
+    function decodeLockedBundle(b64Str) {
+      if (!b64Str) return null;
+      try {
+        const bin = atob(b64Str);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        const jsonStr = new TextDecoder('utf-8').decode(bytes);
+        return JSON.parse(jsonStr);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function normalizeAnswerText(val) {
+      return String(val || '')
+        .replace(/<[^>]+>/g, '')
+        .replace(/\\\(|\\\)|\$/g, '')
+        .replace(/\s+/g, '')
+        .replace(/,/g, '.')
+        .trim()
+        .toLowerCase();
+    }
+
+    function checkQuestionCorrect(slide) {
+      if (!slide || slide.isCoverSlide || slide.isTheorySlide) return true;
+      const ans = userAnswers[slide.id];
+      if (ans === undefined || ans === null) return false;
+
+      if (PUBLISH_MODE === 'teacher') {
+        if (slide.type === 'MCQ') return ans === slide.correctIndex;
+        if (slide.type === 'SA') {
+          return ans[0] && normalizeAnswerText(ans[0]) === normalizeAnswerText(slide.correctAnswer);
+        }
+        if (slide.type === 'TF') {
+          const items = slide.tfItems || [];
+          if (items.length === 0) return false;
+          return items.every((it, idx) => ans[idx] === it.correct);
+        }
+        return false;
+      }
+
+      if (PUBLISH_MODE === 'student-lock') {
+        const bundle = decodeLockedBundle(slide.lockedBundle);
+        if (!bundle) return false;
+        if (slide.type === 'MCQ') return ans === bundle.correctIndex;
+        if (slide.type === 'SA') {
+          return ans[0] && normalizeAnswerText(ans[0]) === normalizeAnswerText(bundle.correctAnswer);
+        }
+        if (slide.type === 'TF') {
+          const corrArr = bundle.tfCorrect || [];
+          if (corrArr.length === 0) return false;
+          return corrArr.every((cVal, idx) => ans[idx] === cVal);
+        }
+        return false;
+      }
+
+      return false;
+    }
+
+    function evaluateAndUnlockCurrent(slide) {
+      if (PUBLISH_MODE !== 'student-lock' || !slide) return;
+      if (unlockedSlides[slide.id]) return;
+
+      if (checkQuestionCorrect(slide)) {
+        const bundle = decodeLockedBundle(slide.lockedBundle);
+        if (bundle) {
+          slide.solution = bundle.solution || "";
+          if (slide.type === 'MCQ') slide.correctIndex = bundle.correctIndex;
+          if (slide.type === 'SA') slide.correctAnswer = bundle.correctAnswer;
+          if (slide.type === 'TF' && Array.isArray(slide.tfItems) && Array.isArray(bundle.tfCorrect)) {
+            slide.tfItems.forEach((it, idx) => { it.correct = bundle.tfCorrect[idx]; });
+          }
+          unlockedSlides[slide.id] = true;
+          showSol = true;
+          saveStateToStorage();
+          showToast("🎉 Chính xác! Đã mở khóa Đáp số & Lời giải chi tiết!");
+        }
+      }
+    }
+
+    function restoreUnlockedSlides() {
+      if (PUBLISH_MODE !== 'student-lock') return;
+      SLIDES.forEach((s) => {
+        if (s.isTheorySlide || s.isCoverSlide) return;
+        if (unlockedSlides[s.id] || checkQuestionCorrect(s)) {
+          const bundle = decodeLockedBundle(s.lockedBundle);
+          if (bundle) {
+            s.solution = bundle.solution || "";
+            if (s.type === 'MCQ') s.correctIndex = bundle.correctIndex;
+            if (s.type === 'SA') s.correctAnswer = bundle.correctAnswer;
+            if (s.type === 'TF' && Array.isArray(s.tfItems) && Array.isArray(bundle.tfCorrect)) {
+              s.tfItems.forEach((it, idx) => { it.correct = bundle.tfCorrect[idx]; });
+            }
+            unlockedSlides[s.id] = true;
+          }
+        }
+      });
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('ios-toast');
+      if (!t) return;
+      t.innerText = msg;
+      t.classList.remove('opacity-0');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('opacity-0'), 2800);
+    }
+
+    function replayManimClass(el, animClass) {
+      if (!el) return;
+      el.classList.remove('manim-active-indicate', 'manim-active-circumscribe', 'manim-active-flash', 'manim-active-wiggle');
+      void el.offsetWidth;
+      el.classList.add(animClass);
+    }
+
+    function triggerManimSpotlight() {
+      const card = document.getElementById('slide-card-container');
+      replayManimClass(card, 'manim-active-flash');
+
+      const explicitEls = document.querySelectorAll('#main-content-scroll .manim-indicate, #main-content-scroll .manim-circumscribe, #main-content-scroll .manim-flash, #main-content-scroll .manim-wiggle');
+      if (explicitEls.length > 0) {
+        explicitEls.forEach((node) => {
+          if (node.classList.contains('manim-circumscribe')) replayManimClass(node, 'manim-active-circumscribe');
+          else if (node.classList.contains('manim-flash')) replayManimClass(node, 'manim-active-flash');
+          else if (node.classList.contains('manim-wiggle')) replayManimClass(node, 'manim-active-wiggle');
+          else replayManimClass(node, 'manim-active-indicate');
+        });
+        showToast("✨ Đã kích hoạt hiệu ứng nhấn mạnh Manim!");
+        return;
+      }
+
+      const solBox = document.getElementById('solution-box');
+      if (showSol && solBox && !solBox.classList.contains('hidden')) {
+        replayManimClass(solBox, 'manim-active-circumscribe');
+      } else {
+        const qBox = document.getElementById('slide-question');
+        replayManimClass(qBox, 'manim-active-indicate');
+      }
+      showToast("✨ Đã kích hoạt điểm nhấn Manim trên slide!");
+    }
+
+    function saveStateToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          currentIndex,
+          userAnswers,
+          unlockedSlides,
+          studentData,
+          timerSeconds,
+          timerRunning,
+          themeIndex: currentThemeIndex,
+          userFontScale
+        }));
+      } catch (e) {}
+    }
+
+    function loadStateFromStorage() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const st = JSON.parse(raw);
+        if (st && typeof st === 'object') {
+          if (typeof st.currentIndex === 'number' && st.currentIndex >= 0 && st.currentIndex < SLIDES.length) {
+            currentIndex = st.currentIndex;
+          }
+          if (st.userAnswers && typeof st.userAnswers === 'object') {
+            userAnswers = st.userAnswers;
+          }
+          if (st.unlockedSlides && typeof st.unlockedSlides === 'object') {
+            unlockedSlides = st.unlockedSlides;
+          }
+          if (st.studentData && typeof st.studentData === 'object') {
+            studentData = st.studentData;
+          }
+          if (typeof st.timerSeconds === 'number' && st.timerSeconds > 0) {
+            timerSeconds = st.timerSeconds;
+          }
+          if (typeof st.timerRunning === 'boolean') {
+            timerRunning = st.timerRunning;
+          }
+          if (typeof st.userFontScale === 'number') {
+            userFontScale = st.userFontScale;
+            applyFontScale();
+          }
+          if (typeof st.themeIndex === 'number') {
+            currentThemeIndex = st.themeIndex % 3;
+            document.body.setAttribute('data-theme', themes[currentThemeIndex]);
+            document.getElementById('theme-btn-icon').innerText = themeIcons[currentThemeIndex];
+            const lbl = document.getElementById('theme-btn-label');
+            if (lbl) lbl.innerText = themeLabels[currentThemeIndex];
+          }
+        }
+      } catch (e) {}
+      restoreUnlockedSlides();
+    }
+
+    function resetExamProgress() {
+      userAnswers = {};
+      unlockedSlides = {};
+      currentIndex = 0;
+      showSol = false;
+      timerSeconds = INITIAL_TIMER_SECONDS;
+      timerRunning = false;
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      renderSlide();
+      toggleTocDrawer();
+      showToast("Đã đặt lại toàn bộ bài làm!");
+    }
+
+    function cycleTheme() {
+      currentThemeIndex = (currentThemeIndex + 1) % 3;
+      document.body.setAttribute('data-theme', themes[currentThemeIndex]);
+      document.getElementById('theme-btn-icon').innerText = themeIcons[currentThemeIndex];
+      const lbl = document.getElementById('theme-btn-label');
+      if (lbl) lbl.innerText = themeLabels[currentThemeIndex];
+      saveStateToStorage();
+    }
+
+    function renderMath() {
+      setTimeout(() => {
+        if (window.MathJax && window.MathJax.typesetPromise) {
+          window.MathJax.typesetPromise().catch((err) => console.log(err));
+        }
+      }, 40);
+    }
+
+    function updateTimerDisplay() {
+      const m = Math.floor(timerSeconds / 60).toString().padStart(2, '0');
+      const s = (timerSeconds % 60).toString().padStart(2, '0');
+      document.getElementById('timer-display').innerText = m + ":" + s;
+    }
+
+    setInterval(() => {
+      if (timerRunning && timerSeconds > 0) {
+        timerSeconds--;
+        updateTimerDisplay();
+        if (timerSeconds % 5 === 0) saveStateToStorage();
+      }
+    }, 1000);
+
+    function startExamSession() {
+      const nameInp = document.getElementById('input-student-name');
+      const classInp = document.getElementById('input-student-class');
+      const sbdInp = document.getElementById('input-student-sbd');
+
+      studentData.name = nameInp ? nameInp.value.trim() : "";
+      studentData.studentClass = classInp ? classInp.value.trim() : "";
+      studentData.sbd = sbdInp ? sbdInp.value.trim() : "";
+
+      timerRunning = true;
+      if (SLIDES.length > 1) {
+        currentIndex = 1;
+        renderSlide();
+      }
+      saveStateToStorage();
+    }
+
+    function updateTocGrid() {
+      const grid = document.getElementById('toc-grid');
+      if (!grid) return;
+      const kw = (document.getElementById('toc-search-input')?.value || '').trim().toLowerCase();
+      grid.innerHTML = '';
+
+      SLIDES.forEach((s, idx) => {
+        const isAnswered = userAnswers[s.id] !== undefined && (typeof userAnswers[s.id] !== 'object' || Object.keys(userAnswers[s.id]).length > 0);
+        if (tocFilter === 'unanswered' && (s.isCoverSlide || s.isTheorySlide || isAnswered)) return;
+        if (tocFilter === 'theory' && !s.isTheorySlide) return;
+        if (tocFilter === 'question' && (s.isCoverSlide || s.isTheorySlide)) return;
+
+        if (kw) {
+          const hay = `${s.title || ''} ${s.sourcePlain || ''}`.toLowerCase();
+          if (!hay.includes(kw)) return;
+        }
+
+        const btn = document.createElement('button');
+        let bgClass = "box-bg border";
+        if (s.isCoverSlide) {
+          bgClass = "bg-indigo-600/30 border-indigo-500 font-black text-indigo-300";
+        } else if (s.isTheorySlide) {
+          bgClass = "bg-purple-600/20 border-purple-500/40 font-bold text-purple-200";
+        } else if (PUBLISH_MODE === 'student-lock' && unlockedSlides[s.id]) {
+          bgClass = "bg-emerald-600 text-white font-black border-emerald-400 shadow-md";
+        } else if (isAnswered) {
+          bgClass = "bg-sky-600 text-white font-black border-sky-400 shadow-md";
+        }
+        if (idx === currentIndex) bgClass += " ring-2 ring-indigo-400 border-indigo-400";
+
+        const srcSubHtml = s.sourcePlain
+          ? `<span class="text-[10px] font-semibold opacity-85 truncate max-w-full mt-0.5 text-amber-300">${s.sourcePlain}</span>`
+          : '';
+
+        btn.className = `btn-touch p-2 rounded-xl text-xs font-bold flex flex-col items-center justify-center transition-all active:scale-95 min-w-0 ${bgClass}`;
+        btn.innerHTML = `<span class="truncate max-w-full">${s.title}</span>${srcSubHtml}`;
+        btn.onclick = () => {
+          currentIndex = idx;
+          const nextS = SLIDES[idx];
+          showSol = (PUBLISH_MODE === 'student-lock' && nextS && !nextS.isTheorySlide && !!unlockedSlides[nextS.id]);
+          renderSlide();
+          toggleTocDrawer();
+          saveStateToStorage();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderSlide() {
+      if (SLIDES.length === 0) return;
+      const s = SLIDES[currentIndex];
+
+      document.getElementById('slide-num-badge').innerText = s.title.toUpperCase();
+      document.getElementById('slide-question').innerHTML = s.question;
+      document.getElementById('slide-solution').innerHTML = s.solution || "Chưa có lời giải chi tiết.";
+      document.getElementById('progress-indicator').innerText = (currentIndex) + " / " + (SLIDES.length - 1);
+
+      const srcBadge = document.getElementById('slide-source-badge');
+      if (srcBadge) {
+        if (s.source && s.source.trim()) {
+          srcBadge.innerHTML = `<i class="fa-solid fa-bookmark mr-1"></i> ${s.source}`;
+          srcBadge.classList.remove('hidden');
+        } else {
+          srcBadge.innerHTML = '';
+          srcBadge.classList.add('hidden');
+        }
+      }
+
+      const colInter = document.getElementById('col-interactive');
+      const footerSol = document.getElementById('footer-sol-bar');
+      const btnSol = document.getElementById('btn-sol-toggle');
+      const solHeading = document.getElementById('solution-box-heading');
+
+      if (s.isCoverSlide) {
+        colInter.classList.add('hidden');
+        footerSol.classList.add('hidden');
+        document.getElementById('slide-type-badge').innerText = "Trang bìa & Thông tin";
+        document.getElementById('progress-indicator').innerText = "Trang Bìa";
+        setTimeout(() => {
+          const nInp = document.getElementById('input-student-name');
+          const cInp = document.getElementById('input-student-class');
+          const sInp = document.getElementById('input-student-sbd');
+          if (nInp && studentData.name) nInp.value = studentData.name;
+          if (cInp && studentData.studentClass) cInp.value = studentData.studentClass;
+          if (sInp && studentData.sbd) sInp.value = studentData.sbd;
+        }, 0);
+      } else if (s.isTheorySlide) {
+        colInter.classList.add('hidden');
+        if (solHeading) {
+          solHeading.innerText = ['dl', 'bd', 'tc', 'hq'].includes(s.theoryEnv)
+            ? "Chứng minh / Giải thích chi tiết:"
+            : "Lời giải chi tiết:";
+        }
+        if (s.hasSolutionBar && PUBLISH_MODE !== 'student-strip') {
+          footerSol.classList.remove('hidden');
+          btnSol.classList.remove('hidden');
+        } else {
+          footerSol.classList.add('hidden');
+        }
+        const theoryTypeLabels = {
+          'vd': 'Ví dụ minh họa',
+          'dl': 'Định lý',
+          'bd': 'Bổ đề',
+          'tc': 'Tính chất',
+          'hq': 'Hệ quả',
+          'dn': 'Định nghĩa',
+          'cy': 'Chú ý',
+          'luuy': 'Lưu ý',
+          'note': 'Ghi chú',
+          'dang': 'Dạng toán & Phương pháp',
+          'tomtat': 'Tóm tắt lý thuyết'
+        };
+        document.getElementById('slide-type-badge').innerText = theoryTypeLabels[s.theoryEnv] || "Tóm tắt lý thuyết / Dạng toán";
+      } else {
+        colInter.classList.remove('hidden');
+        footerSol.classList.remove('hidden');
+        if (solHeading) solHeading.innerText = "Lời giải chi tiết:";
+
+        if (PUBLISH_MODE === 'student-strip') {
+          btnSol.classList.add('hidden');
+        } else {
+          btnSol.classList.remove('hidden');
+        }
+
+        const baseType = s.type === 'MCQ' ? 'Trắc nghiệm' : (s.type === 'TF' ? 'Đúng / Sai' : 'Tự luận / Đáp số');
+        document.getElementById('slide-type-badge').innerText = s.level ? `${baseType} • ${s.level}` : baseType;
+
+        const area = document.getElementById('interactive-area');
+        area.innerHTML = '';
+
+        const isRevealed = (PUBLISH_MODE === 'teacher' && showSol) || (PUBLISH_MODE === 'student-lock' && !!unlockedSlides[s.id]);
+
+        /* ========== 1. TRẮC NGHIỆM 4 PHƯƠNG ÁN (\choice) ========== */
+        if (s.type === 'MCQ') {
+          const gridBox = document.createElement('div');
+          gridBox.className = "grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3";
+
+          (s.options || []).forEach((opt, idx) => {
+            const btn = document.createElement('button');
+            const isSel = userAnswers[s.id] === idx;
+            const isCorrect = idx === s.correctIndex;
+
+            let styleClass = "w-full text-left p-3.5 sm:p-4 rounded-xl sm:rounded-2xl border font-semibold transition-all flex items-center justify-between btn-touch shadow-sm active:scale-[0.99] ";
+
+            if (isRevealed) {
+              if (isCorrect) {
+                styleClass += "bg-emerald-600/40 border-2 border-emerald-400 font-black text-emerald-200 ring-2 sm:ring-4 ring-emerald-500/50 shadow-lg manim-active-circumscribe";
+              } else if (isSel) {
+                styleClass += "bg-rose-600/40 border-2 border-rose-400 font-black text-rose-200 ring-2 sm:ring-4 ring-rose-500/50 manim-active-wiggle";
+              } else {
+                styleClass += "box-bg opacity-50";
+              }
+            } else {
+              if (isSel) {
+                styleClass += "bg-indigo-600/40 border-2 border-indigo-500 font-extrabold text-indigo-200 ring-2 sm:ring-4 ring-indigo-500/30 shadow-md manim-active-indicate";
+              } else {
+                styleClass += "box-bg hover:border-indigo-500/60";
+              }
+            }
+
+            let badgeHtml = "";
+            if (isRevealed) {
+              if (isCorrect) badgeHtml = '<span class="text-[11px] sm:text-xs px-2.5 py-1 rounded-xl bg-emerald-500 text-white font-black shadow-md ml-2 shrink-0 flex items-center gap-1"><i class="fa-solid fa-check"></i> ĐÚNG</span>';
+              else if (isSel) badgeHtml = '<span class="text-[11px] sm:text-xs px-2.5 py-1 rounded-xl bg-rose-500 text-white font-black shadow-md ml-2 shrink-0 flex items-center gap-1"><i class="fa-solid fa-xmark"></i> SAI</span>';
+            }
+
+            btn.className = styleClass;
+            btn.innerHTML = `<div class="flex-1 leading-relaxed min-w-0 break-words">${opt}</div>${badgeHtml}`;
+            btn.onclick = () => {
+              if (isRevealed) return;
+              userAnswers[s.id] = idx;
+              if (PUBLISH_MODE === 'student-lock') {
+                evaluateAndUnlockCurrent(s);
+                if (!unlockedSlides[s.id]) {
+                  showToast("❌ Chưa chính xác, hãy thử chọn phương án khác để mở khóa đáp số!");
+                }
+              }
+              saveStateToStorage();
+              renderSlide();
+              updateTocGrid();
+            };
+            gridBox.appendChild(btn);
+          });
+          area.appendChild(gridBox);
+        } 
+        /* ========== 2. TRẮC NGHIỆM ĐÚNG / SAI (\choiceTF) ========== */
+        else if (s.type === 'TF') {
+          if (!userAnswers[s.id]) userAnswers[s.id] = {};
+          (s.tfItems || []).forEach((item, idx) => {
+            const row = document.createElement('div');
+            row.className = "w-full p-3 sm:p-4 rounded-xl sm:rounded-2xl box-bg border flex flex-col md:flex-row justify-between items-start md:items-center gap-2.5 sm:gap-3 shadow-md";
+            const ans = userAnswers[s.id][idx];
+
+            let trueStyle = "box-bg text-slate-300 border border-slate-700/60 hover:border-indigo-500/60";
+            let falseStyle = "box-bg text-slate-300 border border-slate-700/60 hover:border-indigo-500/60";
+
+            if (isRevealed) {
+              if (item.correct === true) {
+                trueStyle = "bg-emerald-600 text-white font-black border-2 border-emerald-300 ring-2 ring-emerald-500/50 shadow-xl manim-active-circumscribe";
+                falseStyle = (ans === false) ? "bg-rose-600 text-white font-black border-2 border-rose-300 ring-2 ring-rose-500/50 shadow-xl manim-active-wiggle" : "box-bg opacity-40 border border-slate-800";
+              } else {
+                falseStyle = "bg-emerald-600 text-white font-black border-2 border-emerald-300 ring-2 ring-emerald-500/50 shadow-xl manim-active-circumscribe";
+                trueStyle = (ans === true) ? "bg-rose-600 text-white font-black border-2 border-rose-300 ring-2 ring-rose-500/50 shadow-xl manim-active-wiggle" : "box-bg opacity-40 border border-slate-800";
+              }
+            } else {
+              if (ans === true) trueStyle = "bg-indigo-600 text-white font-black border-2 border-indigo-400 ring-2 ring-indigo-500/40 shadow-md manim-active-indicate";
+              if (ans === false) falseStyle = "bg-indigo-600 text-white font-black border-2 border-indigo-400 ring-2 ring-indigo-500/40 shadow-md manim-active-indicate";
+            }
+
+            let trueBadge = (isRevealed && item.correct === true) ? ' <i class="fa-solid fa-check ml-1.5 text-white"></i>' : '';
+            let falseBadge = (isRevealed && item.correct === false) ? ' <i class="fa-solid fa-check ml-1.5 text-white"></i>' : '';
+            
+            if (isRevealed) {
+              if (ans === true && item.correct === false) trueBadge = ' <i class="fa-solid fa-xmark ml-1.5 text-rose-200"></i>';
+              if (ans === false && item.correct === true) falseBadge = ' <i class="fa-solid fa-xmark ml-1.5 text-rose-200"></i>';
+            }
+
+            row.innerHTML = `
+              <div class="flex-1 leading-relaxed font-semibold pr-1 min-w-0 break-words"><b class="text-indigo-400 text-base md:text-lg mr-1.5">${item.label})</b> ${item.statement}</div>
+              <div class="flex gap-2.5 sm:gap-3 shrink-0 w-full md:w-auto justify-end min-w-[200px]">
+                <button onclick="setTF(${s.id}, ${idx}, true)" class="btn-touch flex-1 md:flex-initial px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-sm md:text-base transition-all flex items-center justify-center font-black active:scale-95 ${trueStyle}">
+                  <span>Đúng</span>${trueBadge}
+                </button>
+                <button onclick="setTF(${s.id}, ${idx}, false)" class="btn-touch flex-1 md:flex-initial px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-sm md:text-base transition-all flex items-center justify-center font-black active:scale-95 ${falseStyle}">
+                  <span>Sai</span>${falseBadge}
+                </button>
+              </div>
+            `;
+            area.appendChild(row);
+          });
+        } 
+        /* ========== 3. TRẢ LỜI NGẮN (\shortans / \SA) ========== */
+        else if (s.type === 'SA') {
+          if (!userAnswers[s.id] || typeof userAnswers[s.id] !== 'object') userAnswers[s.id] = {};
+          const userVal = userAnswers[s.id][0] || "";
+
+          const wrap = document.createElement('div');
+          wrap.className = "space-y-3";
+          wrap.innerHTML = `
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input type="text" placeholder="Nhập đáp số..." 
+                class="ios-input flex-1 p-3.5 sm:p-4 rounded-xl sm:rounded-2xl box-bg border-2 border-indigo-500/40 text-base md:text-lg font-black text-amber-400 focus:outline-none focus:border-indigo-400 shadow-inner"
+                value="${userVal.replace(/"/g, '&quot;')}"
+                oninput="onShortAnsInput(${s.id}, this.value)"
+              />
+              ${PUBLISH_MODE === 'student-lock' && !unlockedSlides[s.id] ? `
+              <button onclick="verifyShortAns(${s.id})" class="btn-touch px-5 py-3 rounded-xl sm:rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm shadow-lg active:scale-95">
+                <i class="fa-solid fa-check-double mr-1.5"></i> Kiểm tra đáp số
+              </button>` : ''}
+            </div>
+          `;
+          if (isRevealed) {
+            wrap.innerHTML += `
+              <div class="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-emerald-500/20 border-2 border-emerald-500/50 text-emerald-300 text-sm md:text-base font-bold flex items-center gap-2.5 shadow-lg manim-active-circumscribe">
+                <i class="fa-solid fa-circle-check text-lg text-emerald-400"></i>
+                <span>Đáp số chuẩn: <b class="text-emerald-200 text-base md:text-lg ml-1 manim-active-indicate">${s.correctAnswer}</b></span>
+              </div>
+            `;
+          }
+          area.appendChild(wrap);
+        } 
+        /* ========== 4. TỰ LUẬN (\bt) ========== */
+        else {
+          const essayList = s.essayItems && s.essayItems.length > 0 ? s.essayItems : [{label: 'Đáp số / Kết quả', text: ''}];
+          if (!userAnswers[s.id] || typeof userAnswers[s.id] !== 'object') userAnswers[s.id] = {};
+
+          essayList.forEach((item, idx) => {
+            const wrap = document.createElement('div');
+            wrap.className = "mb-2.5 sm:mb-3 space-y-1.5";
+            wrap.innerHTML = `
+              <div class="text-sm font-bold text-indigo-300">${item.label}:</div>
+              <input type="text" placeholder="Nhập kết quả cho ${item.label}..."
+                class="ios-input w-full p-3.5 sm:p-4 rounded-xl sm:rounded-2xl box-bg border-2 border-indigo-500/40 text-base md:text-lg font-black text-amber-400 focus:outline-none focus:border-indigo-400 shadow-inner"
+                value="${(userAnswers[s.id][idx] || "").replace(/"/g, '&quot;')}"
+                oninput="userAnswers[${s.id}][${idx}] = this.value; saveStateToStorage(); updateTocGrid();"
+              />
+            `;
+            area.appendChild(wrap);
+          });
+        }
+      }
+
+      const solBox = document.getElementById('solution-box');
+      const canShowTheorySol = s.isTheorySlide && s.hasSolutionBar && PUBLISH_MODE !== 'student-strip';
+      const canShowQuestionSol = !s.isTheorySlide && !s.isCoverSlide && (PUBLISH_MODE === 'teacher' || (PUBLISH_MODE === 'student-lock' && unlockedSlides[s.id]));
+
+      if (PUBLISH_MODE === 'student-strip') {
+        solBox.classList.add('hidden');
+      } else if (showSol && (canShowTheorySol || canShowQuestionSol)) {
+        solBox.classList.remove('hidden');
+        replayManimClass(solBox, 'manim-active-circumscribe');
+        btnSol.innerHTML = '<i class="fa-solid fa-eye-slash mr-1.5"></i> Ẩn Lời giải';
+      } else {
+        solBox.classList.add('hidden');
+        if (!s.isTheorySlide && !s.isCoverSlide && PUBLISH_MODE === 'student-lock' && !unlockedSlides[s.id]) {
+          btnSol.innerHTML = '<i class="fa-solid fa-lock mr-1.5"></i> Khóa Lời giải (Làm đúng để mở)';
+        } else {
+          btnSol.innerHTML = '<i class="fa-solid fa-lightbulb mr-1.5"></i> Xem Lời giải';
+        }
+      }
+
+      const mainScroll = document.getElementById('main-content-scroll');
+      if (mainScroll) mainScroll.scrollTop = 0;
+
+      updateTocGrid();
+      renderMath();
+    }
+
+    function onShortAnsInput(sid, val) {
+      if (!userAnswers[sid] || typeof userAnswers[sid] !== 'object') userAnswers[sid] = {};
+      userAnswers[sid][0] = val;
+      if (PUBLISH_MODE === 'student-lock') {
+        const s = SLIDES.find(x => x.id === sid);
+        if (s && checkQuestionCorrect(s)) {
+          evaluateAndUnlockCurrent(s);
+          renderSlide();
+          return;
+        }
+      }
+      saveStateToStorage();
+      updateTocGrid();
+    }
+
+    function verifyShortAns(sid) {
+      const s = SLIDES.find(x => x.id === sid);
+      if (!s) return;
+      evaluateAndUnlockCurrent(s);
+      if (unlockedSlides[sid]) {
+        renderSlide();
+      } else {
+        showToast("❌ Đáp số chưa chính xác, hãy kiểm tra lại!");
+      }
+    }
+
+    function setTF(sid, idx, val) {
+      const s = SLIDES.find(x => x.id === sid);
+      if (!s) return;
+      const isRevealed = (PUBLISH_MODE === 'teacher' && showSol) || (PUBLISH_MODE === 'student-lock' && !!unlockedSlides[sid]);
+      if (isRevealed) return;
+
+      if (!userAnswers[sid]) userAnswers[sid] = {};
+      userAnswers[sid][idx] = val;
+
+      if (PUBLISH_MODE === 'student-lock') {
+        const totalSub = (s.tfItems || []).length;
+        const answeredCount = Object.keys(userAnswers[sid]).length;
+        evaluateAndUnlockCurrent(s);
+        if (!unlockedSlides[sid] && answeredCount === totalSub) {
+          showToast("❌ Có ý chưa đúng, hãy điều chỉnh lại để mở khóa đáp số!");
+        }
+      }
+
+      saveStateToStorage();
+      renderSlide();
+    }
+
+    function nextSlide() {
+      if (currentIndex < SLIDES.length - 1) {
+        currentIndex++;
+        const nextS = SLIDES[currentIndex];
+        showSol = (PUBLISH_MODE === 'student-lock' && nextS && !nextS.isTheorySlide && !!unlockedSlides[nextS.id]);
+        saveStateToStorage();
+        renderSlide();
+      }
+    }
+
+    function prevSlide() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        const prevS = SLIDES[currentIndex];
+        showSol = (PUBLISH_MODE === 'student-lock' && prevS && !prevS.isTheorySlide && !!unlockedSlides[prevS.id]);
+        saveStateToStorage();
+        renderSlide();
+      }
+    }
+
+    function toggleTocDrawer() {
+      const drawer = document.getElementById('toc-drawer');
+      const overlay = document.getElementById('toc-overlay');
+      const isClosed = drawer.classList.contains('translate-x-full');
+      if (isClosed) {
+        drawer.classList.remove('translate-x-full');
+        overlay.classList.remove('hidden');
+      } else {
+        drawer.classList.add('translate-x-full');
+        overlay.classList.add('hidden');
+      }
+    }
+
+    function calculateScore() {
+      let earned = 0, total = 0;
+      SLIDES.forEach(s => {
+        if (s.isTheorySlide || s.isCoverSlide || s.type === 'Essay') return;
+        total += 1;
+        const ans = userAnswers[s.id];
+        if (!ans && ans !== 0) return;
+
+        if (PUBLISH_MODE === 'teacher') {
+          if (s.type === 'MCQ' && ans === s.correctIndex) earned += 1;
+          else if (s.type === 'SA' && ans[0] && normalizeAnswerText(ans[0]) === normalizeAnswerText(s.correctAnswer)) earned += 1;
+          else if (s.type === 'TF') {
+            let itemPts = 0;
+            (s.tfItems || []).forEach((item, i) => { if (ans[i] === item.correct) itemPts += 0.25; });
+            earned += itemPts;
+          }
+        } else if (PUBLISH_MODE === 'student-lock') {
+          const bundle = decodeLockedBundle(s.lockedBundle);
+          if (!bundle) return;
+          if (s.type === 'MCQ' && ans === bundle.correctIndex) earned += 1;
+          else if (s.type === 'SA' && ans[0] && normalizeAnswerText(ans[0]) === normalizeAnswerText(bundle.correctAnswer)) earned += 1;
+          else if (s.type === 'TF') {
+            let itemPts = 0;
+            (bundle.tfCorrect || []).forEach((cVal, i) => { if (ans[i] === cVal) itemPts += 0.25; });
+            earned += itemPts;
+          }
+        }
+      });
+      return total > 0 ? (earned / total) * 10 : 0;
+    }
+
+    function toggleSolution() {
+      const s = SLIDES[currentIndex];
+      if (!s) return;
+
+      if (PUBLISH_MODE === 'student-strip') {
+        return;
+      }
+
+      if (!s.isTheorySlide && !s.isCoverSlide && PUBLISH_MODE === 'student-lock') {
+        if (!unlockedSlides[s.id]) {
+          alert("🔒 ĐÁP SỐ & LỜI GIẢI ĐANG KHÓA!\n\nHãy chọn đúng đáp án trắc nghiệm (hoặc nhập đúng đáp số) của câu này để tự động mở khóa xem Đáp số & Lời giải chi tiết!");
+          return;
+        }
+      }
+
+      showSol = !showSol;
+      renderSlide();
+
+      if (showSol) {
+        setTimeout(() => {
+          const solBox = document.getElementById('solution-box');
+          if (solBox) solBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 150);
+      }
+    }
+
+    function showScoreModal() {
+      const infoBox = document.getElementById('score-student-info');
+      if (studentData.name || studentData.studentClass) {
+        infoBox.innerHTML = `Thí sinh: <b>${studentData.name || 'Chưa nhập'}</b> - Lớp: <b>${studentData.studentClass || 'Chưa nhập'}</b> - SBD: <b>${studentData.sbd || 'N/A'}</b>`;
+      } else {
+        infoBox.innerHTML = `Thí sinh tự do (Chưa nhập tên trên Trang Bìa)`;
+      }
+
+      const numWrap = document.getElementById('score-number-wrap');
+      if (PUBLISH_MODE === 'student-strip') {
+        let answered = 0, totalQ = 0;
+        SLIDES.forEach(s => {
+          if (s.isTheorySlide || s.isCoverSlide) return;
+          totalQ++;
+          const a = userAnswers[s.id];
+          if (a !== undefined && (typeof a !== 'object' || Object.keys(a).length > 0)) answered++;
+        });
+        numWrap.innerHTML = `<span class="text-2xl sm:text-3xl font-black text-emerald-400">Đã làm ${answered} / ${totalQ} câu</span>`;
+        document.getElementById('score-msg').innerText = "✅ Bài làm của bạn đã được ghi nhận (Chế độ không hiển thị đáp án).";
+      } else {
+        const score = calculateScore();
+        numWrap.innerHTML = `<span id="score-val">${score.toFixed(1)}</span> <span class="text-sm opacity-60">/ 10.0</span>`;
+        document.getElementById('score-msg').innerText = PUBLISH_MODE === 'student-lock'
+          ? "💡 Các câu làm đúng đã được mở khóa Đáp số & Lời giải chi tiết!"
+          : "🎉 Hoàn thành phiên trình chiếu bài giảng / đề thi!";
+      }
+
+      document.getElementById('modal-score').classList.remove('hidden');
+    }
+
+    function updateFullscreenUi(active) {
+      const icon = document.getElementById('icon-fullscreen');
+      const label = document.getElementById('label-fullscreen');
+      if (icon) icon.className = active ? "fa-solid fa-compress text-xs sm:text-sm" : "fa-solid fa-expand text-xs sm:text-sm";
+      if (label) label.innerText = active ? "Thu nhỏ" : "Toàn màn hình";
+    }
+
+    function toggleFullScreen() {
+      const doc = document.documentElement;
+      const canNativeFs = !!(doc.requestFullscreen || doc.webkitRequestFullscreen) &&
+                          (document.fullscreenEnabled !== false && document.webkitFullscreenEnabled !== false);
+
+      if (canNativeFs) {
+        if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+          const p = doc.requestFullscreen ? doc.requestFullscreen() : doc.webkitRequestFullscreen();
+          if (p && typeof p.catch === 'function') {
+            p.catch(() => {
+              document.body.classList.toggle('ios-focus-mode');
+              updateFullscreenUi(document.body.classList.contains('ios-focus-mode'));
+            });
+          }
+        } else {
+          if (document.exitFullscreen) document.exitFullscreen();
+          else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+        }
+      } else {
+        const active = document.body.classList.toggle('ios-focus-mode');
+        updateFullscreenUi(active);
+        if (active) {
+          showToast("Đã bật chế độ Tập trung tràn màn hình!");
+        }
+      }
+    }
+
+    document.addEventListener('fullscreenchange', () => updateFullscreenUi(!!document.fullscreenElement));
+    document.addEventListener('webkitfullscreenchange', () => updateFullscreenUi(!!document.webkitFullscreenElement));
+
+    let currentFigureZoom = 1.0;
+
+    function openFigureZoom(containerEl) {
+      const svgEl = containerEl.querySelector('svg');
+      if (!svgEl) return;
+      const zoomContent = document.getElementById('figure-zoom-content');
+      zoomContent.innerHTML = '';
+      const cloned = svgEl.cloneNode(true);
+      cloned.style.maxWidth = '92vw';
+      cloned.style.width = 'min(92vw, 680px)';
+      cloned.style.height = 'auto';
+      zoomContent.appendChild(cloned);
+      currentFigureZoom = 1.0;
+      applyFigureZoom();
+      document.getElementById('modal-figure-zoom').classList.remove('hidden');
+    }
+
+    function adjustFigureZoom(delta) {
+      currentFigureZoom = Math.min(2.75, Math.max(0.75, currentFigureZoom + delta));
+      applyFigureZoom();
+    }
+
+    function resetFigureZoom() {
+      currentFigureZoom = 1.0;
+      applyFigureZoom();
+    }
+
+    function applyFigureZoom() {
+      const zoomContent = document.getElementById('figure-zoom-content');
+      const lbl = document.getElementById('zoom-level-label');
+      if (zoomContent) zoomContent.style.transform = `scale(${currentFigureZoom})`;
+      if (lbl) lbl.innerText = Math.round(currentFigureZoom * 100) + '%';
+    }
+
+    function closeFigureZoom() {
+      document.getElementById('modal-figure-zoom').classList.add('hidden');
+    }
+
+    (function setupTouchSwipe() {
+      const target = document.getElementById('main-content-scroll');
+      if (!target) return;
+      let startX = 0, startY = 0, startTime = 0, ignoreSwipe = false;
+
+      target.addEventListener('touchstart', function(e) {
+        if (!e.touches || e.touches.length !== 1) {
+          ignoreSwipe = true;
+          return;
+        }
+        const el = e.target;
+        if (el && el.closest('input, textarea, select, .table-scroll-wrap, .immini-right, mjx-container[display="true"]')) {
+          ignoreSwipe = true;
+          return;
+        }
+        ignoreSwipe = false;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        startTime = Date.now();
+      }, { passive: true });
+
+      target.addEventListener('touchend', function(e) {
+        if (ignoreSwipe || !e.changedTouches || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        const dt = Date.now() - startTime;
+
+        if (dt < 550 && Math.abs(dx) > 68 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+          if (dx < 0) nextSlide();
+          else prevSlide();
+        }
+      }, { passive: true });
+    })();
+
+    document.addEventListener('keydown', function(e) {
+      const activeTag = document.activeElement ? document.activeElement.tagName.toLowerCase() : '';
+      if (activeTag === 'input' || activeTag === 'textarea') return;
+
+      if (e.key === 'Escape') {
+        if (wbActive) toggleWhiteboard();
+        if (laserActive) toggleLaserPointer();
+        closeFigureZoom();
+        const drawer = document.getElementById('toc-drawer');
+        if (drawer && !drawer.classList.contains('translate-x-full')) toggleTocDrawer();
+        return;
+      }
+
+      const scrollContainer = document.getElementById('main-content-scroll');
+
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        prevSlide();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        nextSlide();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (scrollContainer) scrollContainer.scrollTop -= 100;
+      } else if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (scrollContainer) scrollContainer.scrollTop += 100;
+      } else if (e.key.toLowerCase() === 'm') {
+        e.preventDefault();
+        triggerManimSpotlight();
+      } else if (e.key.toLowerCase() === 'w') {
+        e.preventDefault();
+        toggleWhiteboard();
+      } else if (e.key.toLowerCase() === 'p') {
+        e.preventDefault();
+        toggleLaserPointer();
+      } else if (e.key === ' ' || e.key.toLowerCase() === 'l') {
+        const footerBar = document.getElementById('footer-sol-bar');
+        if (footerBar && !footerBar.classList.contains('hidden')) {
+          e.preventDefault();
+          toggleSolution();
+        }
+      }
+    });
+
+    if (EXAM_INFO.examName) document.getElementById('hdr-exam-title').innerText = EXAM_INFO.examName;
+    if (EXAM_INFO.school) document.getElementById('hdr-school-name').innerText = EXAM_INFO.school;
+
+    const modeBadge = document.getElementById('hdr-mode-badge');
+    if (modeBadge) {
+      if (PUBLISH_MODE === 'student-lock') {
+        modeBadge.innerText = "Học sinh • Mở đáp số khi đúng";
+        modeBadge.className = "hidden md:inline-block px-2 py-0.5 rounded-lg text-[10px] font-black bg-emerald-500/20 text-emerald-300 border border-emerald-500/40";
+      } else if (PUBLISH_MODE === 'student-strip') {
+        modeBadge.innerText = "Học sinh • Đề thi (Ẩn lời giải)";
+        modeBadge.className = "hidden md:inline-block px-2 py-0.5 rounded-lg text-[10px] font-black bg-rose-500/20 text-rose-300 border border-rose-500/40";
+      } else {
+        modeBadge.innerText = "Giáo viên • Full Lời giải";
+        modeBadge.className = "hidden md:inline-block px-2 py-0.5 rounded-lg text-[10px] font-black bg-purple-500/20 text-purple-300 border border-purple-500/40";
+      }
+    }
+
+    loadStateFromStorage();
+    updateTimerDisplay();
+    renderSlide();
+  </script>
+</body>
+</html>
